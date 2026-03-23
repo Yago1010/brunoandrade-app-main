@@ -1,0 +1,143 @@
+{
+  "title": "Profile",
+  "subtitle": "Manage your personal information",
+  "header": {
+    "title": "Profile",
+    "defaultUserName": "User",
+    "defaultEmail": "email@example.com"
+  },
+  "avatar": {
+    "tapToChange": "Tap to change photo"
+  },
+  "menu": {
+    "manageProfile": "Manage Profile",
+    "rateApp": "Rate the app",
+    "support": "Support",
+    "notifications": "Notifications",
+    "logout": "Log out"
+  },
+  "sections": {
+    "accountSettings": "Account Settings",
+    "personalInfo": "Personal Information",
+    "notificationPreferences": "Notification Preferences",
+    "language": "Language",
+    "passwordSecurity": "Password & Security",
+    "others": "Others",
+    "faqs": "FAQs",
+    "logout": "Log out",
+    "deleteAccount": "Delete account",
+    "deviceInfo": "Device Information",
+    "account": "ACCOUNT",
+    "referral": "REFERRAL",
+    "support": "SUPPORT",
+    "dangerZone": "Danger Zone",
+    "dangerDescription": "Actions that can permanently affect your account."
+  },
+  "fields": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "bio": "Biography"
+  },
+  "placeholders": {
+    "name": "Enter your name",
+    "email": "Enter your email",
+    "phone": "Enter your phone",
+    "bio": "Tell us about yourself"
+  },
+  "device": {
+    "model": "Model",
+    "osVersion": "OS Version"
+  },
+  "actions": {
+    "personalData": "Personal data",
+    "referFriend": "Refer and earn",
+    "contactSupport": "Contact support",
+    "logout": "Log out",
+    "deleteAccount": "Delete account",
+    "cancelAccount": "Cancel account"
+  },
+  "modals": {
+    "logoutTitle": "Sign Out",
+    "logoutDescription": "Are you sure you want to sign out? You'll need to enter your email and password to access again.",
+    "logoutConfirm": "Sign Out",
+    "deleteTitle": "Delete Account",
+    "deleteDescription": "This action is irreversible. All your data will be permanently removed. Are you sure you want to continue?",
+    "deleteConfirm": "Delete account",
+    "cancel": "Cancel"
+  },
+  "editProfile": {
+    "title": "Edit Profile",
+    "personalData": "Personal Data",
+    "security": "Security",
+    "name": "Name",
+    "nickname": "Nickname",
+    "birthDate": "Date of Birth",
+    "gender": "Gender",
+    "day": "Day",
+    "month": "Month",
+    "year": "Year",
+    "namePlaceholder": "Enter your name",
+    "nicknamePlaceholder": "Enter your nickname",
+    "saveChanges": "Save Changes",
+    "changePassword": "Change Password",
+    "cancel": "Cancel",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm New Password",
+    "currentPasswordPlaceholder": "Enter your current password",
+    "newPasswordPlaceholder": "Enter new password",
+    "confirmPasswordPlaceholder": "Confirm new password",
+    "passwordHint": "Minimum 8 characters, 1 uppercase letter and 1 number",
+    "updatePassword": "Update Password",
+    "success": "Success",
+    "error": "Error",
+    "profileUpdated": "Profile updated successfully!",
+    "passwordChanged": "Password changed successfully! Please login again.",
+    "updateError": "Error updating profile. Please try again.",
+    "passwordError": "Error changing password. Please check your data.",
+    "manageSubscription": "Manage subscription",
+    "deleteAccount": "Delete account",
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "nicknameRequired": "Nickname is required",
+      "invalidDay": "Invalid day (1-31)",
+      "invalidMonth": "Invalid month (1-12)",
+      "invalidYear": "Invalid year (1900-2099)",
+      "currentPasswordRequired": "Current password is required",
+      "passwordMinLength": "Password must be at least 8 characters",
+      "passwordUppercase": "Password must have at least 1 uppercase letter",
+      "passwordNumber": "Password must have at least 1 number",
+      "confirmPasswordRequired": "Password confirmation is required",
+      "passwordMismatch": "Passwords do not match",
+      "passwordSameAsCurrent": "New password cannot be the same as current"
+    },
+    "passwordValidation": {
+      "currentPasswordRequired": "Current password is required",
+      "passwordMinLength": "Minimum 8 characters",
+      "passwordUppercase": "Must contain uppercase letter",
+      "passwordLowercase": "Must contain lowercase letter",
+      "passwordNumber": "Must contain a number",
+      "confirmPasswordRequired": "Password confirmation is required",
+      "passwordMismatch": "Passwords do not match"
+    },
+    "actions": {
+      "saveNewPassword": "Save new password"
+    },
+    "passwordModal": {
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "confirmNewPassword": "Confirm your new password"
+    }
+  },
+  "terms": {
+    "title": "FAQ",
+    "termsOfService": "Terms of Service",
+    "privacyPolicy": "Privacy Policy"
+  }
+}

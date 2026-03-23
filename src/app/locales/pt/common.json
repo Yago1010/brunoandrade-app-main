@@ -1,0 +1,178 @@
+{
+  "buttons": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "clear": "Limpar",
+    "back": "Voltar",
+    "next": "Continuar",
+    "start": "Começar",
+    "newUser": "Novo Usuário",
+    "logout": "Sair",
+    "retry": "Tentar novamente"
+  },
+  "ok": "OK",
+  "messages": {
+    "loading": "Carregando...",
+    "error": "Ocorreu um erro",
+    "success": "Sucesso!",
+    "noData": "Nenhum dado encontrado",
+    "dataCleared": "Dados limpos com sucesso",
+    "dataSaved": "Dados salvos com sucesso"
+  },
+  "labels": {
+    "language": "Idioma"
+  },
+  "user": "Usuário",
+  "analysis": {
+    "viewSummary": "Ver resumo",
+    "completeAnalysis": "Sua Análise Completa",
+    "analysisDescription": "Com base nas suas respostas, identificamos padrões importantes em sua vida. Nosso programa personalizado vai ajudá-lo a transformar esses padrões e alcançar seus objetivos.",
+    "getFreeDays": "Assinar agora"
+  },
+  "tabBar": {
+    "home": "Início",
+    "rewards": "Recompensas",
+    "goals": "Tarefas",
+    "history": "Histórico",
+    "profile": "Perfil",
+    "games": "Jogos",
+    "me": "Eu"
+  },
+  "healthy": "saudável",
+  "problematic": "problemático",
+  "good": "boa",
+  "regular": "regular",
+  "bad": "ruim",
+  "months": {
+    "january": "Janeiro",
+    "february": "Fevereiro",
+    "march": "Março",
+    "april": "Abril",
+    "may": "Maio",
+    "june": "Junho",
+    "july": "Julho",
+    "august": "Agosto",
+    "september": "Setembro",
+    "october": "Outubro",
+    "november": "Novembro",
+    "december": "Dezembro"
+  },
+  "placeholders": {
+    "day": "Dia",
+    "month": "Mês",
+    "year": "Ano",
+    "loading": "Salvando...",
+    "enterTitle": "Digite o título...",
+    "askAnything": "Pergunte-me qualquer coisa...",
+    "sendMessage": "Envie uma mensagem...",
+    "sendMessageToFroide": "Envie uma mensagem para Froide..."
+  },
+  "dates": {
+    "today": "Hoje",
+    "yesterday": "Ontem",
+    "daysAgo": "{{days}} dias atrás"
+  },
+  "errors": {
+    "connectionFailed": "Falha na conexão após múltiplas tentativas",
+    "conversationNoTitle": "Conversa sem título",
+    "loadAnalysisError": "Erro ao carregar análise",
+    "updateTitleError": "Erro ao atualizar título",
+    "genericError": "Algo deu errado!",
+    "audio": {
+      "title": "Erro de Áudio",
+      "message": "O áudio está temporariamente indisponível devido a erros anteriores. Tente novamente em alguns minutos."
+    },
+    "unexpectedError": "Ocorreu um erro inesperado. Tente novamente.",
+    "connectionError": "Erro na conexão",
+    "assistantConnectionError": "Erro ao conectar com o assistente",
+    "initializationError": "Erro ao inicializar conversação",
+    "voiceConnectionError": "Erro na conexão de voz",
+    "voiceChatError": "Erro ao iniciar chat de voz",
+    "authError": "Erro na autenticação",
+    "updateError": "Não foi possível atualizar",
+    "deleteError": "Não foi possível deletar",
+    "dateUnavailable": "Data indisponível"
+  },
+  "home": {
+    "title": "Protocolo Bruce Wayne",
+    "dayFormat": "Dia {{day}}",
+    "subtitle": "Você está indo bem, continue!",
+    "tabs": {
+      "todo": "A fazer",
+      "done": "Feito"
+    },
+    "status": {
+      "inProgress": "Em andamento",
+      "todo": "Fazer"
+    },
+    "loading": "Carregando...",
+    "noTasks": "Nenhuma tarefa disponível",
+    "tasksBlocked": {
+      "title": "Tarefa Bloqueada",
+      "titleAfter23h": "Tarefas Bloqueadas",
+      "message": "Esta tarefa não pode ser iniciada pois terminaria após 23:00. Você não tem tempo suficiente para concluí-la antes do limite. As tarefas devem ser concluídas até 23:00.",
+      "messageAfter23h": "As tarefas estão bloqueadas após 23h. Você poderá fazer tarefas novamente a partir de 00:00."
+    },
+    "welcome": {
+      "title": "Como posso ajudar você hoje?",
+      "subtitle": "Converse comigo por texto ou voz"
+    },
+    "voice": {
+      "listening": "Escutando...",
+      "speaking": "Falando...",
+      "ready": "Pronto",
+      "paused": "Pausado",
+      "connecting": "Conectando...",
+      "microphoneMuted": "Microfone desativado",
+      "startSpeaking": "Comece a falar"
+    },
+    "quickChats": {
+      "anxietyHelp": "Preciso de ajuda com ansiedade",
+      "personalGoals": "Quero estabelecer metas pessoais"
+    },
+    "actions": {
+      "startConversation": "Iniciar conversa",
+      "deleteConversation": "Deletar conversa"
+    },
+    "passwordStrength": {
+      "upperLower": "Letras maiúsculas e minúsculas",
+      "number": "Um número"
+    }
+  },
+  "taskTimer": {
+    "autoComplete": "Essa tarefa é concluída automaticamente",
+    "started": "Tarefa iniciada",
+    "completed": "Tarefa concluída",
+    "completedLabel": "Concluído"
+  },
+  "dailyJournal": {
+    "title": "Protocolo Bruce Wayne",
+    "dayFormat": "Dia {{day}}/{{month}}",
+    "questions": {
+      "dayReview": "Como foi o seu dia?",
+      "gratitude": "Pelo que você é grato hoje?",
+      "learned": "O que aprendeu?"
+    },
+    "placeholder": "Escreva aqui...",
+    "saving": "Salvando...",
+    "save": "Salvar",
+    "taskNotFound": "Tarefa não encontrada"
+  },
+  "alarmTime": {
+    "title": "Horário do Alarme",
+    "subtitle": "Configure o horário do seu alarme diário",
+    "save": "Salvar",
+    "saving": "Salvando..."
+  },
+  "rewards": {
+    "loading": "Carregando...",
+    "completeTasks": "Complete as tarefas",
+    "noReward": "Sem recompensa",
+    "timeRemainingLabel": "PARA CONCLUIR AS TAREFAS",
+    "failedLabel": "VOCE FALHOU",
+    "title": "Recompensas",
+    "noRewards": "Você ainda não possui nenhuma recompensa"
+  }
+}

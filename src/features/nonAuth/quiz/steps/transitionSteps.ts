@@ -1,0 +1,72 @@
+import type { IQuizStep } from "../types/steps";
+
+const alwaysValid = (): boolean => true;
+
+export const transitionSteps: IQuizStep[] = [
+  {
+    id: "situation",
+    title: "quiz.steps.situation.title",
+    subtitle: "quiz.steps.situation.subtitle",
+    placeholder: "",
+    dataKey: "name",
+    validation: alwaysValid,
+    type: "situation",
+    buttonText: "quiz.steps.situation.button",
+  },
+  {
+    id: "challengeSelect",
+    title: "quiz.steps.challengeSelect.title",
+    subtitle: "quiz.steps.challengeSelect.subtitle",
+    placeholder: "",
+    dataKey: "challengeLevel",
+    validation: alwaysValid,
+    type: "challengeSelect",
+    buttonText: "quiz.steps.challengeSelect.button",
+  },
+  {
+    id: "challengeCommitment",
+    title: "quiz.steps.challengeCommitment.title",
+    placeholder: "",
+    dataKey: "name",
+    validation: alwaysValid,
+    type: "textHighlight",
+    buttonText: "quiz.steps.challengeCommitment.button",
+  },
+  {
+    id: "notification",
+    title: "quiz.steps.notification.title",
+    placeholder: "",
+    dataKey: "name",
+    validation: alwaysValid,
+    type: "notificationCard",
+    buttonText: "quiz.steps.notification.button",
+  },
+  {
+    id: "transformation",
+    title: "quiz.steps.transformation.title",
+    placeholder: "",
+    dataKey: "name",
+    validation: alwaysValid,
+    type: "textHighlight",
+    buttonText: "quiz.steps.transformation.button",
+  },
+  {
+    id: "wallpaperSelect",
+    title: "quiz.steps.wallpaperSelect.title",
+    subtitle: "quiz.steps.wallpaperSelect.subtitle",
+    placeholder: "",
+    dataKey: "wallpaper",
+    validation: alwaysValid,
+    type: "wallpaperSelect",
+    buttonText: "quiz.steps.wallpaperSelect.button",
+  },
+  {
+    id: "testimonial",
+    title: "quiz.steps.testimonial.title",
+    placeholder: "",
+    dataKey: "name",
+    validation: alwaysValid,
+    type: "testimonial",
+    buttonText: "quiz.steps.testimonial.button",
+  },
+];

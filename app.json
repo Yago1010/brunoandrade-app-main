@@ -1,0 +1,115 @@
+{
+  "expo": {
+    "name": "Protocolo Bruce Wayne",
+    "slug": "protocolo-bruce-wayne",
+    "version": "1.0.27",
+    "orientation": "portrait",
+    "icon": "./assets/icone.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "fonts": [
+      "./assets/fonts/Gebuk-Regular.ttf",
+      "./assets/fonts/Gebuk-Regular.otf"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.weesoft.protocolobrucewayne",
+      "buildNumber": "27",
+      "infoPlist": {
+        "CFBundleShortVersionString": "1.0.27",
+        "CFBundleVersion": "27",
+        "CFBundleDisplayName": "PBW",
+        "NSCameraUsageDescription": "Para chamadas de vídeo",
+        "NSUserNotificationsUsageDescription": "Para enviar notificações importantes sobre sua jornada",
+        "NSPhotoLibraryUsageDescription": "Este app não acessa diretamente sua galeria de fotos, mas algumas funcionalidades podem referenciar essas APIs para compatibilidade com o sistema",
+        "NSPhotoLibraryAddUsageDescription": "Para salvar wallpapers inspiradores na sua galeria",
+        "NSSpeechRecognitionUsageDescription": "Para permitir que você responda ao quiz usando sua voz, convertendo sua fala em texto",
+        "NSMicrophoneUsageDescription": "Precisamos do microfone para captar sua voz no quiz e converter em texto",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSSupportsLiveActivities": true,
+        "BGTaskSchedulerPermittedIdentifiers": [
+          "com.protocolobrucewayne.timer-update"
+        ],
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "com.weesoft.protocolobrucewayne",
+              "com.googleusercontent.apps.708709298557-o63uue8knet0taebs2poqlh0fnkirvbb"
+            ]
+          }
+        ]
+      },
+      "entitlements": {
+        "com.apple.developer.applesignin": ["Default"],
+        "com.apple.developer.family-controls": true,
+        "com.apple.developer.background-modes": ["fetch", "processing"]
+      },
+      "appleTeamId": "44YK7G8T4D"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/fav.png",
+        "backgroundColor": "#000000"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.CAMERA",
+        "android.permission.VIBRATE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ],
+      "package": "com.weesoft.protocolobrucewayne"
+    },
+    "web": {
+      "favicon": "./assets/fav.png"
+    },
+    "plugins": [
+      [
+        "@react-native-voice/voice",
+        {
+          "microphonePermission": "Precisamos do microfone para captar sua voz no quiz e converter em texto",
+          "speechRecognitionPermission": "Para permitir que você responda ao quiz usando sua voz, convertendo sua fala em texto"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icone.png",
+          "color": "#000000"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Para salvar wallpapers inspiradores na sua galeria",
+          "savePhotosPermission": "Para salvar wallpapers inspiradores na sua galeria",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "react-native-permissions",
+        {
+          "iosPermissions": [
+            "Camera",
+            "Microphone",
+            "SpeechRecognition",
+            "Notifications"
+          ]
+        }
+      ],
+      [
+        "@config-plugins/react-native-webrtc",
+        {
+          "cameraPermission": "Para chamadas de vídeo"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

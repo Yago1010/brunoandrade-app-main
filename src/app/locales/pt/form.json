@@ -1,0 +1,34 @@
+{
+  "title": "Formulário",
+  "subtitle": "Preencha seus dados",
+  "fields": {
+    "name": {
+      "label": "Nome",
+      "placeholder": "Digite seu nome completo"
+    },
+    "email": {
+      "label": "E-mail",
+      "placeholder": "Digite seu e-mail"
+    },
+    "phone": {
+      "label": "Telefone",
+      "placeholder": "(11) 99999-9999"
+    },
+    "birthDate": {
+      "label": "Data de Nascimento",
+      "placeholder": "Selecione sua data de nascimento"
+    },
+    "bio": {
+      "label": "Biografia",
+      "placeholder": "Conte um pouco sobre você"
+    }
+  },
+  "validation": {
+    "required": "Este campo é obrigatório",
+    "invalidEmail": "E-mail inválido",
+    "minLength": "Mínimo de {{count}} caracteres",
+    "maxLength": "Máximo de {{count}} caracteres",
+    "invalidPhone": "Telefone inválido"
+  },
+  "characterCount": "{{current}}/{{max}} caracteres"
+}

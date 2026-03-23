@@ -1,0 +1,241 @@
+import { MMKV } from "react-native-mmkv";
+
+import type {
+  IConversation,
+  IConversationMessage,
+} from "../api/conversationService";
+
+const storage = new MMKV({
+  id: "conversation-cache",
+  encryptionKey: "froide-conversation-key",
+});
+
+const CACHE_PREFIX = "conv_";
+const MESSAGES_PREFIX = "msgs_";
+const LIST_KEY = "conversation_list";
+const CACHE_EXPIRY_MS = 30 * 60 * 1000;
+
+interface ICachedData<T> {
+  data: T;
+  timestamp: number;
+}
+
+class ConversationCacheService {
+  private isExpired(timestamp: number): boolean {
+    return Date.now() - timestamp > CACHE_EXPIRY_MS;
+  }
+
+  saveConversationList(conversations: IConversation[]): void {
+    try {
+      const cached: ICachedData<IConversation[]> = {
+        data: conversations,
+        timestamp: Date.now(),
+      };
+      storage.set(LIST_KEY, JSON.stringify(cached));
+    } catch (error) {
+      console.error("Erro ao salvar lista de conversas no cache:", error);
+    }
+  }
+
+  getConversationList(): IConversation[] | null {
+    try {
+      const cached = storage.getString(LIST_KEY);
+      if (!cached) return null;
+
+      const parsed: ICachedData<IConversation[]> = JSON.parse(cached);
+
+      if (this.isExpired(parsed.timestamp)) {
+        storage.delete(LIST_KEY);
+        return null;
+      }
+
+      return parsed.data;
+    } catch (error) {
+      console.error("Erro ao recuperar lista de conversas do cache:", error);
+      return null;
+    }
+  }
+
+  saveConversation(conversationId: string, conversation: IConversation): void {
+    try {
+      const key = `${CACHE_PREFIX}${conversationId}`;
+      const cached: ICachedData<IConversation> = {
+        data: conversation,
+        timestamp: Date.now(),
+      };
+      storage.set(key, JSON.stringify(cached));
+    } catch (error) {
+      console.error(
+        `Erro ao salvar conversa ${conversationId} no cache:`,
+        error
+      );
+    }
+  }
+
+  getConversation(conversationId: string): IConversation | null {
+    try {
+      const key = `${CACHE_PREFIX}${conversationId}`;
+      const cached = storage.getString(key);
+      if (!cached) return null;
+
+      const parsed: ICachedData<IConversation> = JSON.parse(cached);
+
+      if (this.isExpired(parsed.timestamp)) {
+        storage.delete(key);
+        return null;
+      }
+
+      return parsed.data;
+    } catch (error) {
+      console.error(
+        `Erro ao recuperar conversa ${conversationId} do cache:`,
+        error
+      );
+      return null;
+    }
+  }
+
+  saveMessages(conversationId: string, messages: IConversationMessage[]): void {
+    try {
+      const key = `${MESSAGES_PREFIX}${conversationId}`;
+      const cached: ICachedData<IConversationMessage[]> = {
+        data: messages,
+        timestamp: Date.now(),
+      };
+      storage.set(key, JSON.stringify(cached));
+    } catch (error) {
+      console.error(
+        `Erro ao salvar mensagens da conversa ${conversationId}:`,
+        error
+      );
+    }
+  }
+
+  getMessages(conversationId: string): IConversationMessage[] | null {
+    try {
+      const key = `${MESSAGES_PREFIX}${conversationId}`;
+      const cached = storage.getString(key);
+      if (!cached) return null;
+
+      const parsed: ICachedData<IConversationMessage[]> = JSON.parse(cached);
+
+      if (this.isExpired(parsed.timestamp)) {
+        storage.delete(key);
+        return null;
+      }
+
+      return parsed.data;
+    } catch (error) {
+      console.error(
+        `Erro ao recuperar mensagens da conversa ${conversationId}:`,
+        error
+      );
+      return null;
+    }
+  }
+
+  updateConversationInList(
+    conversationId: string,
+    updates: Partial<IConversation>
+  ): void {
+    try {
+      const list = this.getConversationList();
+      if (!list) return;
+
+      const updatedList = list.map((conv) =>
+        conv.id === conversationId ? { ...conv, ...updates } : conv
+      );
+
+      this.saveConversationList(updatedList);
+    } catch (error) {
+      console.error(
+        `Erro ao atualizar conversa ${conversationId} na lista:`,
+        error
+      );
+    }
+  }
+
+  addMessageToConversation(
+    conversationId: string,
+    message: IConversationMessage
+  ): void {
+    try {
+      const messages = this.getMessages(conversationId) || [];
+      messages.push(message);
+      this.saveMessages(conversationId, messages);
+
+      this.updateConversationInList(conversationId, {
+        message_count: messages.length,
+        last_message_at: message.created_at,
+        last_modality: message.modality,
+      });
+    } catch (error) {
+      console.error(
+        `Erro ao adicionar mensagem à conversa ${conversationId}:`,
+        error
+      );
+    }
+  }
+
+  deleteConversation(conversationId: string): void {
+    try {
+      storage.delete(`${CACHE_PREFIX}${conversationId}`);
+      storage.delete(`${MESSAGES_PREFIX}${conversationId}`);
+
+      const list = this.getConversationList();
+      if (list) {
+        const filteredList = list.filter((conv) => conv.id !== conversationId);
+        this.saveConversationList(filteredList);
+      }
+    } catch (error) {
+      console.error(
+        `Erro ao deletar conversa ${conversationId} do cache:`,
+        error
+      );
+    }
+  }
+
+  clearCache(): void {
+    try {
+      const keys = storage.getAllKeys();
+      keys.forEach((key) => {
+        if (
+          key.startsWith(CACHE_PREFIX) ||
+          key.startsWith(MESSAGES_PREFIX) ||
+          key === LIST_KEY
+        ) {
+          storage.delete(key);
+        }
+      });
+    } catch (error) {
+      console.error("Erro ao limpar cache de conversas:", error);
+    }
+  }
+
+  getCacheSize(): number {
+    try {
+      const keys = storage.getAllKeys();
+      let size = 0;
+
+      keys.forEach((key) => {
+        if (
+          key.startsWith(CACHE_PREFIX) ||
+          key.startsWith(MESSAGES_PREFIX) ||
+          key === LIST_KEY
+        ) {
+          const value = storage.getString(key);
+          if (value) {
+            size += value.length;
+          }
+        }
+      });
+
+      return size;
+    } catch (error) {
+      console.error("Erro ao calcular tamanho do cache:", error);
+      return 0;
+    }
+  }
+}
+
+export const conversationCache = new ConversationCacheService();

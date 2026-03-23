@@ -1,0 +1,35 @@
+{
+  "title": "Loja recompensas",
+  "subtitle": "Use o seu dinheiro para ter recompensas",
+  "search": "Pesquisar",
+  "purchase": "Comprar",
+  "purchased": "Comprado",
+  "insufficientBalance": "Saldo insuficiente",
+  "confirmPurchase": "Confirmar compra",
+  "purchaseSuccess": "Compra realizada com sucesso!",
+  "purchaseError": "Erro ao realizar compra",
+  "myPurchases": "Minhas compras",
+  "noPurchases": "Você ainda não comprou nenhum item",
+  "noItems": "Nenhum item disponível",
+  "loading": "Carregando...",
+  "types": {
+    "video": "Vídeo",
+    "presencialEvent": "Evento Presencial",
+    "onlineEvent": "Evento Online",
+    "community": "Comunidade"
+  },
+  "details": {
+    "owner": "Proprietário",
+    "value": "Valor",
+    "description": "Descrição",
+    "videoUrl": "Link do vídeo",
+    "eventDate": "Data do evento",
+    "eventTime": "Horário",
+    "eventLocation": "Local",
+    "onlineEventLink": "Link do evento",
+    "onlineEventTime": "Horário",
+    "communityLink": "Link da comunidade",
+    "communityName": "Nome da comunidade"
+  }
+}
+

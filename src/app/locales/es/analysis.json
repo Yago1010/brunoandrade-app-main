@@ -1,0 +1,37 @@
+{
+  "error": {
+    "title": "Error en el Análisis",
+    "message": "Ocurrió un error al procesar tu análisis.",
+    "buttons": {
+      "retry": "Intentar de nuevo",
+      "backToQuiz": "Volver al cuestionario"
+    }
+  },
+  "welcome": {
+    "greeting": "Este es tu",
+    "title": "Análisis Personal",
+    "subtitle": "Basado en tus respuestas, aquí está tu perfil:"
+  },
+  "sections": {
+    "personal": "Vida personal",
+    "professional": "Vida profesional",
+    "financial": "Vida financiera",
+    "academic": "Vida académica",
+    "social": "Vida social"
+  },
+  "loading": {
+    "steps": {
+      "calculating": "Calculando puntuaciones de las áreas...",
+      "finalizing": "Finalizando análisis..."
+    },
+    "motivational": [
+      "Procesando tu análisis personalizado...",
+      "Analizando patrones de comportamiento...",
+      "Identificando tus características principales..."
+    ]
+  },
+  "scientificReferences": {
+    "title": "Nuestra base científica",
+    "subtitle": "Obtuvimos datos y fundamentos de estas fuentes para crear la app"
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "defaultYou": "you",
+  "steps": {
+    "name": {
+      "title": "What is your name?",
+      "placeholder": "Enter your name",
+      "button": "Start"
+    },
+    "situation": {
+      "title": "Understanding better\nyour situation",
+      "subtitle": "Answer all questions honestly",
+      "footer": "We will use your answers to create a protocol that will change your life.",
+      "button": "Let's start"
+    },
+    "gender": {
+      "title": "What is your gender?",
+      "placeholder": "Select an option"
+    },
+    "lifeDescription": {
+      "title": "How would you describe\nyour life currently?",
+      "placeholder": "Select an option"
+    },
+    "mainReason": {
+      "title": "What is the most important\nreason for you to join the\nBruce Wayne Protocol?",
+      "placeholder": "Select an option"
+    },
+    "challengeSelect": {
+      "title": "Choose your challenge",
+      "subtitle": "Think carefully before choosing...",
+      "infoText": "You can change your level during the protocol",
+      "button": "Let's start",
+      "challenges": {
+        "easy": {
+          "title": "Easy",
+          "description": "For those who want to evolve, but start slowly.",
+          "duration": "21 days"
+        },
+        "medium": {
+          "title": "Medium",
+          "description": "For the obstinate, made for the brave.",
+          "duration": "40 days"
+        },
+        "hard": {
+          "title": "Hard",
+          "description": "For those who refuse to be mediocre.",
+          "duration": "90 days"
+        }
+      }
+    },
+    "challengeCommitment": {
+      "title": "Commitment",
+      "button": "Continue",
+      "line1": {
+        "text": "You are **courageous**...",
+        "highlight": "courageous"
+      },
+      "line2": "Let's see if you keep your word.",
+      "line3": "Within the protocol, there are no weekends, holidays, or excuses.",
+      "line4": {
+        "text": "Only what **must** be done.",
+        "highlight": "must"
+      }
+    },
+    "notification": {
+      "title": "Notification",
+      "line1": "The system identified your potential.",
+      "line2": "Do you accept the challenge, {{name}}?",
+      "button": "Accept"
+    },
+    "transformation": {
+      "title": "Transformation",
+      "button": "Continue",
+      "line1": "You were just one more in the crowd.",
+      "line2": {
+        "text": "From now on you will stop living on **autopilot**",
+        "highlight": "autopilot"
+      },
+      "line3": {
+        "text": "You will **become** another man.",
+        "highlight": "become"
+      }
+    },
+    "wallpaperSelect": {
+      "title": "Choose a lock screen to mark your journey...",
+      "subtitle": "Only victory matters",
+      "button": "Save and continue"
+    },
+    "lastTimeProtagonist": {
+      "title": "When was the last time\nyou felt like the protagonist\nof your own life?",
+      "placeholder": "Select an option"
+    },
+    "dailyMotivation": {
+      "title": "What motivates your journey\nevery day?",
+      "placeholder": "Select an option"
+    },
+    "harmfulHabits": {
+      "title": "Are there harmful habits\nthat are preventing\nyour progress?",
+      "placeholder": "Select an option"
+    },
+    "testimonial": {
+      "topText": "After 30 days, you will be another man. You will overcome your pains and become unrecognizable.",
+      "highlight": "30 days",
+      "name": "Lucca Gadiolli, 20",
+      "text": "Doing the Bruce Wayne protocol is an unfair advantage, I've been practicing it for a year and my life has changed completely. Before I was stagnant, anxious, didn't see my life moving forward, the protocol made me build discipline and become a real man.",
+      "button": "Continue"
+    },
+    "goals": {
+      "title": "What are your goals?",
+      "placeholder": "You can choose more than one option",
+      "subtitle": "You can choose more than one option"
+    },
+    "weeklyDistractionHours": {
+      "title": "How many hours per week do you lose to distractions?",
+      "placeholder": "Select the number of hours",
+      "subtitle": "Social media, masturbation, and games."
+    },
+    "screenTimePermissionImage": {
+      "title": "Screen Time Permission",
+      "text1": "To enter the Bruce Wayne Protocol...",
+      "text2": "This must end!",
+      "text3": "A distracted man is a",
+      "text3Highlight": "fragile",
+      "text4": "Activate permissions by clicking continue."
+    },
+    "scientificResearch": {
+      "title": "Scientific Research",
+      "text1": "Scientific research shows that it takes",
+      "highlight1": "21 days",
+      "text2": "to build a new habit and",
+      "highlight2": "60 days",
+      "text3": "to",
+      "highlight3": "transform",
+      "text4": "your life",
+      "topic1": "Increase your Energy",
+      "topic2": "Reduce fatigue",
+      "topic3": "Gain strength",
+      "referencesTitle": "Scientific research",
+      "ref1": {
+        "title": "How are habits formed: Modelling ha...",
+        "domain": "psycnet.apa.org"
+      },
+      "ref2": {
+        "title": "Making health habitual: the psyc…..",
+        "domain": "pmc.ncbi.nlm.nih.gov"
+      },
+      "ref3": {
+        "title": "Time to Form a Habit: A Syst...",
+        "domain": "pubmed.ncbi.nlm.nih.gov"
+      },
+      "ref4": {
+        "title": "how long does it really take to form a h...",
+        "domain": "blogs.ucl.ac.uk"
+      },
+      "ref5": {
+        "title": "'Little by Little' Supports Habit Form...",
+        "domain": "nihrecord.nih.gov"
+      },
+      "ref6": {
+        "title": "66 days to build better sleep ha...",
+        "domain": "www.theguardian.com"
+      }
+    },
+    "notificationPermission": {
+      "title": "Activate permissions to\nstart the Bruce Wayne\nprotocol.",
+      "cardTitle": "Notifications",
+      "cardText": "Be reminded of your tasks within the Bruce Wayne protocol"
+    },
+    "analysis": {
+      "header": "Bruce Wayne Protocol",
+      "text1": "Analyzing your current habits...",
+      "text2": "Preparing your protocol...",
+      "text3": "Identifying patterns...",
+      "text4": "Finalizing..."
+    },
+    "currentEvaluation": {
+      "title": "Your current evaluation",
+      "subtitle": "Based on your previous answers",
+      "button": "See potential",
+      "energy": "Energy",
+      "focus": "Focus",
+      "anxiety": "Anxiety",
+      "insecurity": "Insecurity",
+      "strength": "Strength",
+      "discipline": "Discipline"
+    },
+    "potentialResults": {
+      "title": "Your potential in {{days}} days",
+      "subtitle": "Based on your previous answers",
+      "button": "I accept the challenge",
+      "energy": "Energy",
+      "focus": "Focus",
+      "anxiety": "Anxiety",
+      "insecurity": "Insecurity",
+      "strength": "Strength",
+      "discipline": "Discipline"
+    },
+    "challengeAcceptance": {
+      "title": "Bruce Wayne Protocol",
+      "button": "Continue",
+      "group1": {
+        "line1": "From now on you will be a professional."
+      },
+      "group2": {
+        "line1": "You will be intentional in everything you do."
+      },
+      "group3": {
+        "line1": {
+          "text": "All that matters to you is completing your daily challenges.",
+          "highlight": "daily challenges"
+        }
+      },
+      "group4": {
+        "line1": "No excuses and no imaginary obstacles."
+      },
+      "group5": {
+        "line1": "All that matters is victory."
+      }
+    },
+    "prePaywall1": {
+      "title": "In {{days}} days, you will become the",
+      "subtitle": "Your destiny awaits. You will unlock your true potential until",
+      "button": "Start protocol",
+      "benefit1": "You will feel more motivated and energized than ever",
+      "benefit2": "Your dopamine reward system will be renewed",
+      "benefit3": "Your physical strength will drastically improve",
+      "benefit4": "Your discipline will be enviable"
+    },
+    "prePaywall2": {
+      "title": "Your productivity",
+      "button": "Start protocol"
+    },
+    "finalResults": {
+      "title": "Your results in {{days}} days",
+      "subtitle": "Based on your previous answers",
+      "energy": "Energy",
+      "focus": "Focus",
+      "anxiety": "Anxiety",
+      "insecurity": "Insecurity",
+      "strength": "Strength",
+      "discipline": "Discipline"
+    },
+    "age": {
+      "title": "What is your age?",
+      "placeholder": "So we can suggest the best configuration for you"
+    },
+    "occupation": {
+      "title": "What is your current occupation?",
+      "placeholder": "Select an option"
+    },
+    "appSelection": {
+      "instruction": "Select these apps on the next screen",
+      "protocolText": "This is part of the protocol"
+    }
+  },
+  "options": {
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "lifeDescription": {
+      "fullySatisfied": "I'm fully satisfied",
+      "goodAndImproving": "I'm good and want to improve",
+      "moreOrLess": "I'm doing more or less",
+      "oftenSad": "I often feel sad and\nrarely feel happy",
+      "needHelp": "I'm at rock bottom and need\nhelp"
+    },
+    "mainReason": {
+      "lackMotivation": "Lack of motivation and discipline",
+      "improveCareer": "Improve my studies and career",
+      "overcomePorn": "Overcome porn addiction",
+      "gainMuscle": "Build muscle and get in shape",
+      "becomeImpressive": "Become an impressive {{gender}}"
+    },
+    "lastTimeProtagonist": {
+      "onlyToday": "Only today",
+      "fewWeeksAgo": "A few weeks ago",
+      "fewMonthsAgo": "A few months ago",
+      "soLongDontRemember": "It's been so long I don't remember"
+    },
+    "dailyMotivation": {
+      "earnMoney": "Earn money",
+      "avoidBeingFired": "Avoid being fired",
+      "supportFamily": "Support my family",
+      "achieveGoals": "Achieve my goals and\ndreams",
+      "noneOfTheAbove": "None of the above"
+    },
+    "goals": {
+      "buyCar": "Buy a car",
+      "getInShape": "Get in shape",
+      "buildCareer": "Build a successful career",
+      "findLove": "Find the love of my life",
+      "buyHouse": "Buy a house",
+      "makeFamilyProud": "Make my family proud"
+    },
+    "harmfulHabits": {
+      "smoking": "Smoking",
+      "masturbation": "Masturbation",
+      "alcohol": "Alcohol",
+      "drugs": "Drugs",
+      "noneOfTheAbove": "None of the above"
+    },
+    "occupation": {
+      "highSchool": "High School Student",
+      "college": "College Student",
+      "postGrad": "Post Graduate",
+      "softwareDev": "Software Development",
+      "ceoFounder": "CEO/Founder",
+      "remoteWorker": "Remote Worker",
+      "financeOps": "Finance / Ops / Consulting",
+      "artContent": "Art / Content",
+      "other": "Other"
+    }
+  },
+  "textInput": {
+    "placeholder": "Type your answer here..."
+  },
+  "inputToggle": {
+    "typeText": "Type text",
+    "recordAudio": "Record audio",
+    "chooseInputMethod": "Choose how you want to respond"
+  },
+  "characterCounter": {
+    "minimumCharacters": "minimum characters"
+  },
+  "buttons": {
+    "continue": "Continue",
+    "next": "Next",
+    "back": "Back"
+  }
+}

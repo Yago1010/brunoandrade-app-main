@@ -1,0 +1,126 @@
+{
+  "menu": {
+    "title": "History",
+    "noHistory": "no history at the moment"
+  },
+  "tabs": {
+    "home": "Home",
+    "target": "Target",
+    "profile": "Profile"
+  },
+  "voice": {
+    "connecting": "Setting up... Please wait before speaking",
+    "listening": "Listening",
+    "speaking": "Speaking... Tap to pause",
+    "paused": "Paused"
+  },
+  "startNewConversation": "Start a new conversation",
+  "defaultUserName": "User",
+  "greetingText": "How are you\nfeeling today?",
+  "analysis": {
+    "title": "Your analysis",
+    "personal": "Personal life",
+    "professional": "Professional life",
+    "financial": "Financial life",
+    "academic": "Academic life",
+    "social": "Social life"
+  },
+  "achievements": {
+    "title": "Your Achievements",
+    "emptyState": "Your achievements will appear here soon"
+  },
+  "preChat": {
+    "title": "Tap the color that best describes how you feel right now",
+    "feelings": {
+      "anxious": {
+        "text": "Anxious",
+        "messages": [
+          "Get Out, I'm really anxious today, what should I do?",
+          "I can't stop thinking about a thousand things… can you help me?",
+          "My heart is racing and I don't know why. Can you talk to me?",
+          "How can I calm this anxiety right now?",
+          "It feels like I'm not in control of anything… what do I do?",
+          "Get Out, I'm nervous just thinking about tomorrow. Can you listen?",
+          "I feel a weight on my chest, can talking to you help relieve it?"
+        ]
+      },
+      "confident": {
+        "text": "Confident",
+        "messages": [
+          "Get Out, I'm full of confidence today, how can I make the most of it?",
+          "I feel like I can conquer anything… where do I start?",
+          "I'm confident, but I'm afraid of losing this energy. How do I maintain it?",
+          "How can I use this confidence for something that truly matters?",
+          "Get Out, today I really believe in myself. What can I do with this?",
+          "I'm firm in my choices, how can I maximize this moment?",
+          "How can I turn today's confidence into lasting results?"
+        ]
+      },
+      "sad": {
+        "text": "Sad",
+        "messages": [
+          "Get Out, I'm sad and can't even explain it properly… can you listen?",
+          "Nothing seems to make sense today… what do I do with this sadness?",
+          "I want to understand where this pain comes from… can you talk to me?",
+          "I feel like crying and I feel alone. Can you comfort me?",
+          "How do I deal with this sadness that doesn't seem to go away?",
+          "Get Out, is it wrong for me to feel so down?",
+          "Today my heart feels heavy… can you help me lighten it?"
+        ]
+      },
+      "unmotivated": {
+        "text": "Unmotivated",
+        "messages": [
+          "Get Out, I have no energy for anything today… what do I do?",
+          "I don't even feel like getting up. Can you help me change this?",
+          "How do I recover motivation when nothing feels appealing?",
+          "Everything seems boring… what can I do?",
+          "Get Out, I'm discouraged about my plans. What do you think?",
+          "Is there a way to believe in myself again when I feel like this?",
+          "How do I take the first step when I have no energy at all?"
+        ]
+      },
+      "happy": {
+        "text": "Happy",
+        "messages": [
+          "Get Out, I'm so happy today! How can I make the most of this joy?",
+          "I want to keep this good moment… is there a way to anchor it?",
+          "I feel my heart is light. How can I spread this joy?",
+          "I'm happy for no reason, just wanting to share with someone. Can I share with you?",
+          "Get Out, does joy also teach something? What might mine be showing?",
+          "How can I use this happiness to boost my dreams?",
+          "This joy surprised me… how do I keep it longer?"
+        ]
+      },
+      "insecure": {
+        "text": "Insecure",
+        "messages": [
+          "Get Out, I'm full of insecurity today. Can you talk to me?",
+          "I'm not believing in myself right now… what do I do?",
+          "I'm afraid of making mistakes in everything. How do I deal with this?",
+          "Get Out, why do I feel so small compared to others?",
+          "Today it seems like nothing I do is enough. What do you think?",
+          "How can I find more security within myself?",
+          "Get Out, what if I'm never good enough?"
+        ]
+      }
+    }
+  },
+  "blockedApps": {
+    "title": "Blocked apps",
+    "appSingular": "blocked app",
+    "appPlural": "blocked apps"
+  },
+  "wakeUpModal": {
+    "title": "Did you wake up?",
+    "failureTitle": "You failed!",
+    "failureMessage": "You did not wake up on time. Your balance and rewards will be maintained, but you will return to {day1} of the protocol tomorrow.",
+    "timerDescription": "This is the remaining time you have to mark that you woke up and unlock the tasks. If time runs out, you will return to {day1} of the protocol tomorrow.",
+    "infoMessage": "You did not wake up on time today. Therefore, you cannot do tasks today. You will return to {day1} of the protocol tomorrow.",
+    "buttonWokeUp": "I woke up",
+    "buttonLater": "Later",
+    "buttonUnderstood": "Understood",
+    "day1": "Day 1",
+    "wokeUpOnTime": "woke up on time"
+  }
+}

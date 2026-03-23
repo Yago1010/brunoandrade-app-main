@@ -1,0 +1,169 @@
+{
+  "title": "Perfil",
+  "subtitle": "Gerencie suas informações pessoais",
+  "sections": {
+    "personalInfo": "Informações Pessoais",
+    "deviceInfo": "Informações do Dispositivo",
+    "account": "CONTA",
+    "referral": "INDICAÇÃO",
+    "support": "SUPORTE",
+    "dangerZone": "Zona de Perigo",
+    "dangerDescription": "Ações que podem afetar permanentemente sua conta."
+  },
+  "fields": {
+    "name": "Nome",
+    "email": "Email",
+    "phone": "Telefone",
+    "bio": "Biografia"
+  },
+  "placeholders": {
+    "name": "Digite seu nome",
+    "email": "Digite seu email",
+    "phone": "Digite seu telefone",
+    "bio": "Conte um pouco sobre você"
+  },
+  "device": {
+    "model": "Modelo",
+    "osVersion": "Versão do SO"
+  },
+  "stats": {
+    "totalUsers": "Total de usuários",
+    "lastCreated": "Último criado",
+    "lastAccess": "Último acesso"
+  },
+  "actions": {
+    "personalData": "Dados pessoais",
+    "referFriend": "Indique e ganhe",
+    "contactSupport": "Fale com o suporte",
+    "logout": "Sair do app",
+    "deleteAccount": "Deletar conta",
+    "cancelAccount": "Cancelar conta",
+    "editProfile": "Editar Perfil",
+    "clearData": "Limpar Dados",
+    "createNew": "Criar Novo"
+  },
+  "modals": {
+    "logoutTitle": "Sair da Conta",
+    "logoutDescription": "Tem certeza que deseja sair? Ao sair, você precisará inserir seu e-mail e senha para acessar novamente.",
+    "logoutConfirm": "Sair",
+    "deleteTitle": "Excluir Conta",
+    "deleteDescription": "Esta ação é irreversível. Todos os seus dados serão permanentemente removidos. Tem certeza que deseja continuar?",
+    "deleteConfirm": "Excluir conta",
+    "cancel": "Cancelar"
+  },
+  "header": {
+    "title": "Perfil",
+    "defaultUserName": "Usuário",
+    "defaultEmail": "email@exemplo.com"
+  },
+  "avatar": {
+    "tapToChange": "Toque para alterar foto"
+  },
+  "menu": {
+    "manageProfile": "Gerenciar Perfil",
+    "rateApp": "Avalie o app",
+    "support": "Suporte",
+    "notifications": "Notificações",
+    "logout": "Deslogar"
+  },
+  "sections": {
+    "accountSettings": "Configurações da Conta",
+    "personalInfo": "Informações pessoais",
+    "notificationPreferences": "Preferências de notificações",
+    "language": "Idioma",
+    "passwordSecurity": "Senha e Segurança",
+    "others": "Outros",
+    "faqs": "FAQs",
+    "logout": "Sair da conta",
+    "deleteAccount": "Excluir conta"
+  },
+  "confirmClear": {
+    "title": "Confirmar",
+    "message": "Tem certeza que deseja limpar todos os dados?",
+    "confirm": "Sim, limpar",
+    "cancel": "Cancelar"
+  },
+  "noUsers": {
+    "title": "Nenhum usuário cadastrado",
+    "description": "Comece criando seu primeiro usuário"
+  },
+  "editProfile": {
+    "title": "Informações Pessoais",
+    "personalData": "Informações Pessoais",
+    "security": "Segurança",
+    "firstName": "Primeiro nome:",
+    "lastName": "Segundo nome:",
+    "email": "E-mail:",
+    "birthDate": "Data de Nascimento:",
+    "gender": "Gênero:",
+    "nationality": "Nacionalidade:",
+    "contact": "Contato:",
+    "phone": "Telefone:",
+    "firstNamePlaceholder": "Input text",
+    "lastNamePlaceholder": "Input text",
+    "emailPlaceholder": "Input text",
+    "birthDatePlaceholder": "Input text",
+    "nationalityPlaceholder": "Input text",
+    "contactPlaceholder": "Input text",
+    "phonePlaceholder": "Input number",
+    "save": "Salvar",
+    "saveChanges": "Salvar Alterações",
+    "changePassword": "Alterar Senha",
+    "cancel": "Cancelar",
+    "currentPassword": "Senha Atual",
+    "newPassword": "Nova Senha",
+    "confirmPassword": "Confirmar Nova Senha",
+    "currentPasswordPlaceholder": "Digite sua senha atual",
+    "newPasswordPlaceholder": "Digite a nova senha",
+    "confirmPasswordPlaceholder": "Confirme a nova senha",
+    "passwordHint": "Mínimo 8 caracteres, 1 letra maiúscula e 1 número",
+    "updatePassword": "Atualizar Senha",
+    "success": "Sucesso",
+    "error": "Erro",
+    "profileUpdated": "Perfil atualizado com sucesso!",
+    "passwordChanged": "Senha alterada com sucesso! Faça login novamente.",
+    "updateError": "Erro ao atualizar perfil. Tente novamente.",
+    "passwordError": "Erro ao alterar senha. Verifique os dados.",
+    "manageSubscription": "Gerenciar assinatura",
+    "deleteAccount": "Deletar conta",
+    "gender": {
+      "male": "Homem",
+      "female": "Mulher",
+      "other": "Outro"
+    },
+    "errors": {
+      "firstNameRequired": "Primeiro nome é obrigatório",
+      "invalidEmail": "E-mail inválido",
+      "invalidContact": "E-mail de contato inválido",
+      "currentPasswordRequired": "Senha atual é obrigatória",
+      "passwordMinLength": "A senha deve ter no mínimo 8 caracteres",
+      "passwordUppercase": "A senha deve ter pelo menos 1 letra maiúscula",
+      "passwordNumber": "A senha deve ter pelo menos 1 número",
+      "confirmPasswordRequired": "Confirmação de senha é obrigatória",
+      "passwordMismatch": "As senhas não coincidem",
+      "passwordSameAsCurrent": "A nova senha não pode ser igual à atual"
+    },
+    "passwordValidation": {
+      "currentPasswordRequired": "Senha atual é obrigatória",
+      "passwordMinLength": "Mínimo 8 caracteres",
+      "passwordUppercase": "Deve conter uma letra maiúscula",
+      "passwordLowercase": "Deve conter uma letra minúscula",
+      "passwordNumber": "Deve conter um número",
+      "confirmPasswordRequired": "Confirmação de senha é obrigatória",
+      "passwordMismatch": "As senhas não coincidem"
+    },
+    "actions": {
+      "saveNewPassword": "Salvar nova senha"
+    },
+    "passwordModal": {
+      "currentPassword": "Senha atual",
+      "newPassword": "Nova senha",
+      "confirmNewPassword": "Confirme sua nova senha"
+    }
+  },
+  "terms": {
+    "title": "FAQ",
+    "termsOfService": "Termos de Serviço",
+    "privacyPolicy": "Política de Privacidade"
+  }
+}

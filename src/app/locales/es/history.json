@@ -1,0 +1,13 @@
+{
+  "title": "Historial",
+  "search": "Buscar",
+  "searchPlaceholder": "Buscar conversaciones...",
+  "noConversationsFound": "No se encontraron conversaciones",
+  "noConversationsYet": "Aún no hay conversaciones",
+  "tryOtherTerms": "Intenta buscar con otros términos",
+  "startConversation": "Inicia una conversación para verla aquí",
+  "emptyState": {
+    "title": "Aún no hay conversaciones",
+    "subtitle": "Tus conversaciones aparecerán aquí"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "error": {
+    "title": "Analysis Error",
+    "message": "An error occurred while processing your analysis.",
+    "buttons": {
+      "retry": "Try again",
+      "backToQuiz": "Back to quiz"
+    }
+  },
+  "welcome": {
+    "greeting": "This is your",
+    "title": "Personal Analysis",
+    "subtitle": "Based on your answers, here is your profile:"
+  },
+  "sections": {
+    "personal": "Personal life",
+    "professional": "Professional life",
+    "financial": "Financial life",
+    "academic": "Academic life",
+    "social": "Social life"
+  },
+  "loading": {
+    "steps": {
+      "calculating": "Calculating area scores...",
+      "finalizing": "Finalizing analysis..."
+    },
+    "motivational": [
+      "Processing your personalized analysis...",
+      "Analyzing behavioral patterns...",
+      "Identifying your main characteristics..."
+    ]
+  },
+  "scientificReferences": {
+    "title": "Our scientific foundation",
+    "subtitle": "We gathered data and fundamentals from these sources to create the app"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "clear": "Clear",
+    "back": "Back",
+    "next": "Next",
+    "start": "Start",
+    "newUser": "New User",
+    "logout": "Logout",
+    "retry": "Try again"
+  },
+  "ok": "OK",
+  "messages": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "noData": "No data found",
+    "dataCleared": "Data cleared successfully",
+    "dataSaved": "Data saved successfully"
+  },
+  "user": "User",
+  "labels": {
+    "language": "Language"
+  },
+  "analysis": {
+    "viewSummary": "View summary",
+    "completeAnalysis": "Your Complete Analysis",
+    "analysisDescription": "Based on your answers, we've identified important patterns in your life. Our personalized program will help you transform these patterns and achieve your goals.",
+    "getFreeDays": "Subscribe now"
+  },
+  "tabBar": {
+    "home": "Home",
+    "rewards": "Rewards",
+    "goals": "Tasks",
+    "history": "History",
+    "profile": "Profile",
+    "games": "Games",
+    "me": "Me"
+  },
+  "healthy": "healthy",
+  "problematic": "problematic",
+  "good": "good",
+  "regular": "regular",
+  "bad": "bad",
+  "months": {
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December"
+  },
+  "placeholders": {
+    "day": "Day",
+    "month": "Month",
+    "year": "Year",
+    "loading": "Saving...",
+    "enterTitle": "Enter title...",
+    "askAnything": "Ask me anything...",
+    "sendMessage": "Send a message...",
+    "sendMessageToFroide": "Send a message to Froide..."
+  },
+  "dates": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "daysAgo": "{{days}} days ago"
+  },
+  "errors": {
+    "connectionFailed": "Connection failed after multiple attempts",
+    "conversationNoTitle": "Untitled conversation",
+    "loadAnalysisError": "Error loading analysis",
+    "updateTitleError": "Error updating title",
+    "genericError": "Something went wrong!",
+    "audio": {
+      "title": "Audio Error",
+      "message": "Audio is temporarily unavailable due to previous errors. Please try again in a few minutes."
+    },
+    "unexpectedError": "An unexpected error occurred. Please try again.",
+    "connectionError": "Connection error",
+    "assistantConnectionError": "Error connecting to assistant",
+    "initializationError": "Error initializing conversation",
+    "voiceConnectionError": "Voice connection error",
+    "voiceChatError": "Error starting voice chat",
+    "authError": "Authentication error",
+    "updateError": "Could not update",
+    "deleteError": "Could not delete",
+    "dateUnavailable": "Date unavailable"
+  },
+  "home": {
+    "title": "Protocol Bruce Wayne",
+    "dayFormat": "Day {{day}}",
+    "subtitle": "You're doing well, keep it up!",
+    "tabs": {
+      "todo": "To do",
+      "done": "Done"
+    },
+    "status": {
+      "inProgress": "In progress",
+      "todo": "To do"
+    },
+    "loading": "Loading...",
+    "noTasks": "No tasks available",
+    "tasksBlocked": {
+      "title": "Task Blocked",
+      "titleAfter23h": "Tasks Blocked",
+      "message": "This task cannot be started because it would end after 11:00 PM. You don't have enough time to complete it before the deadline. Tasks must be completed by 11:00 PM.",
+      "messageAfter23h": "Tasks are blocked after 11 PM. You will be able to do tasks again starting at 00:00."
+    },
+    "welcome": {
+      "title": "How can I help you today?",
+      "subtitle": "Talk to me via text or voice"
+    },
+    "voice": {
+      "listening": "Listening...",
+      "speaking": "Speaking...",
+      "ready": "Ready",
+      "paused": "Paused",
+      "connecting": "Connecting...",
+      "microphoneMuted": "Microphone muted",
+      "startSpeaking": "Start speaking"
+    },
+    "quickChats": {
+      "anxietyHelp": "I need help with anxiety",
+      "personalGoals": "I want to set personal goals"
+    },
+    "actions": {
+      "startConversation": "Start conversation",
+      "deleteConversation": "Delete conversation"
+    },
+    "passwordStrength": {
+      "upperLower": "Uppercase and lowercase letters",
+      "number": "One number"
+    }
+  },
+  "taskTimer": {
+    "autoComplete": "This task is completed automatically",
+    "started": "Task started",
+    "completed": "Task completed",
+    "completedLabel": "Completed"
+  },
+  "dailyJournal": {
+    "title": "Protocol Bruce Wayne",
+    "dayFormat": "Day {{day}}/{{month}}",
+    "questions": {
+      "dayReview": "How was your day?",
+      "gratitude": "What are you grateful for today?",
+      "learned": "What did you learn?"
+    },
+    "placeholder": "Write here...",
+    "saving": "Saving...",
+    "save": "Save",
+    "taskNotFound": "Task not found"
+  },
+  "alarmTime": {
+    "title": "Alarm Time",
+    "subtitle": "Set your daily alarm time",
+    "save": "Save",
+    "saving": "Saving..."
+  },
+  "rewards": {
+    "loading": "Loading...",
+    "completeTasks": "Complete the tasks",
+    "noReward": "No reward",
+    "timeRemainingLabel": "TO COMPLETE THE TASKS",
+    "failedLabel": "YOU FAILED",
+    "title": "Rewards",
+    "noRewards": "You don't have any rewards yet"
+  }
+}

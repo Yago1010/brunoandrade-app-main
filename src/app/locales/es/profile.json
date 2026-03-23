@@ -1,0 +1,161 @@
+{
+  "title": "Perfil",
+  "subtitle": "Administra tu información personal",
+  "header": {
+    "title": "Perfil",
+    "defaultUserName": "Usuario",
+    "defaultEmail": "email@ejemplo.com"
+  },
+  "avatar": {
+    "tapToChange": "Toca para cambiar foto"
+  },
+  "menu": {
+    "manageProfile": "Administrar Perfil",
+    "rateApp": "Califica la app",
+    "support": "Soporte",
+    "notifications": "Notificaciones",
+    "logout": "Cerrar sesión"
+  },
+  "sections": {
+    "accountSettings": "Configuración de la Cuenta",
+    "personalInfo": "Información Personal",
+    "notificationPreferences": "Preferencias de Notificación",
+    "language": "Idioma",
+    "passwordSecurity": "Contraseña y Seguridad",
+    "others": "Otros",
+    "faqs": "FAQs",
+    "logout": "Cerrar sesión",
+    "deleteAccount": "Eliminar cuenta",
+    "deviceInfo": "Información del Dispositivo",
+    "account": "CUENTA",
+    "referral": "REFERIDOS",
+    "support": "SOPORTE",
+    "dangerZone": "Zona de Peligro",
+    "dangerDescription": "Acciones que pueden afectar permanentemente tu cuenta."
+  },
+  "fields": {
+    "name": "Nombre",
+    "email": "Email",
+    "phone": "Teléfono",
+    "bio": "Biografía"
+  },
+  "placeholders": {
+    "name": "Ingresa tu nombre",
+    "email": "Ingresa tu email",
+    "phone": "Ingresa tu teléfono",
+    "bio": "Cuéntanos un poco sobre ti"
+  },
+  "device": {
+    "model": "Modelo",
+    "osVersion": "Versión del SO"
+  },
+  "stats": {
+    "totalUsers": "Total de usuarios",
+    "lastCreated": "Último creado",
+    "lastAccess": "Último acceso"
+  },
+  "actions": {
+    "personalData": "Datos personales",
+    "referFriend": "Refiere y gana",
+    "contactSupport": "Contactar soporte",
+    "logout": "Cerrar sesión",
+    "deleteAccount": "Eliminar cuenta",
+    "cancelAccount": "Cancelar cuenta",
+    "editProfile": "Editar Perfil",
+    "clearData": "Limpiar Datos",
+    "createNew": "Crear Nuevo"
+  },
+  "modals": {
+    "logoutTitle": "Cerrar Sesión",
+    "logoutDescription": "¿Estás seguro que deseas salir? Tendrás que ingresar tu correo y contraseña para acceder nuevamente.",
+    "logoutConfirm": "Salir",
+    "deleteTitle": "Eliminar Cuenta",
+    "deleteDescription": "Esta acción es irreversible. Todos tus datos serán eliminados permanentemente. ¿Estás seguro que deseas continuar?",
+    "deleteConfirm": "Eliminar cuenta",
+    "cancel": "Cancelar"
+  },
+  "confirmClear": {
+    "title": "Confirmar",
+    "message": "¿Estás seguro de que quieres limpiar todos los datos?",
+    "confirm": "Sí, limpiar",
+    "cancel": "Cancelar"
+  },
+  "noUsers": {
+    "title": "Ningún usuario registrado",
+    "description": "Comienza creando tu primer usuario"
+  },
+  "editProfile": {
+    "title": "Editar Perfil",
+    "personalData": "Datos Personales",
+    "security": "Seguridad",
+    "name": "Nombre",
+    "nickname": "Apodo",
+    "birthDate": "Fecha de Nacimiento",
+    "gender": "Género",
+    "day": "Día",
+    "month": "Mes",
+    "year": "Año",
+    "namePlaceholder": "Ingresa tu nombre",
+    "nicknamePlaceholder": "Ingresa tu apodo",
+    "saveChanges": "Guardar Cambios",
+    "changePassword": "Cambiar Contraseña",
+    "cancel": "Cancelar",
+    "currentPassword": "Contraseña Actual",
+    "newPassword": "Nueva Contraseña",
+    "confirmPassword": "Confirmar Nueva Contraseña",
+    "currentPasswordPlaceholder": "Ingresa tu contraseña actual",
+    "newPasswordPlaceholder": "Ingresa la nueva contraseña",
+    "confirmPasswordPlaceholder": "Confirma la nueva contraseña",
+    "passwordHint": "Mínimo 8 caracteres, 1 letra mayúscula y 1 número",
+    "updatePassword": "Actualizar Contraseña",
+    "success": "Éxito",
+    "error": "Error",
+    "profileUpdated": "¡Perfil actualizado con éxito!",
+    "passwordChanged": "¡Contraseña cambiada con éxito! Inicia sesión nuevamente.",
+    "updateError": "Error al actualizar el perfil. Intenta nuevamente.",
+    "passwordError": "Error al cambiar la contraseña. Verifica los datos.",
+    "manageSubscription": "Administrar suscripción",
+    "deleteAccount": "Eliminar cuenta",
+    "gender": {
+      "male": "Hombre",
+      "female": "Mujer",
+      "other": "Otro"
+    },
+    "errors": {
+      "nameRequired": "El nombre es obligatorio",
+      "nicknameRequired": "El apodo es obligatorio",
+      "invalidDay": "Día inválido (1-31)",
+      "invalidMonth": "Mes inválido (1-12)",
+      "invalidYear": "Año inválido (1900-2099)",
+      "currentPasswordRequired": "La contraseña actual es obligatoria",
+      "passwordMinLength": "La contraseña debe tener al menos 8 caracteres",
+      "passwordUppercase": "La contraseña debe tener al menos 1 letra mayúscula",
+      "passwordNumber": "La contraseña debe tener al menos 1 número",
+      "confirmPasswordRequired": "La confirmación de contraseña es obligatoria",
+      "passwordMismatch": "Las contraseñas no coinciden",
+      "passwordSameAsCurrent": "La nueva contraseña no puede ser igual a la actual"
+    },
+    "passwordValidation": {
+      "currentPasswordRequired": "La contraseña actual es obligatoria",
+      "passwordMinLength": "Mínimo 8 caracteres",
+      "passwordUppercase": "Debe contener letra mayúscula",
+      "passwordLowercase": "Debe contener letra minúscula",
+      "passwordNumber": "Debe contener un número",
+      "confirmPasswordRequired": "La confirmación de contraseña es obligatoria",
+      "passwordMismatch": "Las contraseñas no coinciden"
+    },
+    "actions": {
+      "saveNewPassword": "Guardar nueva contraseña"
+    },
+    "passwordModal": {
+      "currentPassword": "Contraseña actual",
+      "newPassword": "Nueva contraseña",
+      "confirmNewPassword": "Confirme su nueva contraseña"
+    }
+  },
+  "terms": {
+    "title": "FAQ",
+    "termsOfService": "Términos de Servicio",
+    "privacyPolicy": "Política de Privacidad"
+  }
+}

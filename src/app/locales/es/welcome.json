@@ -1,0 +1,19 @@
+{
+  "title": "Bienvenido(a) a Froide",
+  "subtitle": "Este espacio es tuyo. Aquí podrás explorar tus emociones con cuidado, profundidad y respeto",
+  "description": "Aquí podrás explorar tus emociones con cuidado, profundidad y respeto",
+  "selectLanguage": "Selecciona tu idioma",
+  "currentLanguage": "Idioma actual",
+  "welcomeMessage": "Bienvenido",
+  "protocoloBruceWayne": "Protocolo Bruce Wayne",
+  "sejaBemVindoAo": "Bienvenido al",
+  "cliqueNoBotao": "Haz clic en el botón si aceptas el desafío",
+  "buttons": {
+    "continue": "Continuar",
+    "start": "Comenzar",
+    "continueWithApple": "Continuar con Apple",
+    "continueWithGoogle": "Continuar con Google"
+  },
+  "alreadyHaveAccount": "Ya tengo mi cuenta",
+  "usuarios": "Usuarios"
+}

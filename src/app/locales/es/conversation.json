@@ -1,0 +1,24 @@
+{
+  "newConversation": "Nueva Conversación",
+  "conversation": "Conversación",
+  "startingConversation": "Iniciando conversación...",
+  "sendMessage": "Envía un mensaje a Froide...",
+  "connectionError": "Error de Conexión",
+  "connectionErrorMessage": "No se pudo establecer conexión con el servidor. Por favor, intente nuevamente más tarde.",
+  "settings": {
+    "title": "Configuración de la Conversación",
+    "newTitlePlaceholder": "Ingrese el nuevo título",
+    "rename": "Renombrar Conversación",
+    "delete": "Eliminar Conversación",
+    "deleteConfirmation": "¿Está seguro de que desea eliminar esta conversación? Esta acción no se puede deshacer.",
+    "deleteTitle": "Eliminar Conversación"
+  },
+  "actions": {
+    "saveTitle": "Guardar Título",
+    "editTitle": "Editar",
+    "enterTitlePlaceholder": "Ingrese título..."
+  },
+  "untitled": "Sin título",
+  "noMessages": "Sin mensajes",
+  "error": "Error"
+}

@@ -1,0 +1,26 @@
+export const STEP_NAMES = {
+  WELCOME: "welcomeStep",
+  NAME: "nameStep",
+  CURRENT_CHALLENGE: "currentChallenge",
+  CURRENT_GOAL: "currentGoal",
+  NEGATIVE_MARKS: "negativeMarks",
+  POSITIVE_MARKS: "positiveMarks",
+  DAILY_SENSATIONS: "dailySensations",
+  BASIC_NEEDS: "basicNeeds",
+  BASIC_NEEDS_REASON: "basicNeedsReason",
+  EXPRESSION: "expression",
+  EXPRESSION_ACTIVITY: "expressionActivity",
+  RELATIONSHIP_PATTERN: "relationshipPatternStep",
+  SIGNIFICANT_RELATIONSHIPS: "significantRelationships",
+  CONFLICT_RESPONSE: "conflictResponse",
+  REJECTION_RESPONSE: "rejectionResponse",
+  FINANCIAL_NATURE: "financialNature",
+  LIFE_HISTORY_FEELING: "lifeHistoryFeelingStep",
+  PERSONAL_GUILT: "personalGuilt",
+  PAST_RESOLVED: "pastResolved",
+  PRESENT_BLOCKED: "presentBlocked",
+  FUTURE_WORRY: "futureWorry",
+  ANALYSIS: "analysisStep",
+} as const;
+
+export type StepName = (typeof STEP_NAMES)[keyof typeof STEP_NAMES];

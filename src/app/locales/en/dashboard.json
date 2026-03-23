@@ -1,0 +1,29 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Application overview",
+  "widgets": {
+    "users": {
+      "title": "Users"
+    },
+    "revenue": {
+      "title": "Revenue"
+    },
+    "orders": {
+      "title": "Orders"
+    },
+    "growth": {
+      "title": "Growth"
+    }
+  },
+  "stats": {
+    "title": "Statistics",
+    "totalUsers": "Total users",
+    "activeUsers": "Active users",
+    "revenue": "Revenue",
+    "growth": "Growth"
+  },
+  "buttons": {
+    "refresh": "Refresh",
+    "profile": "Profile"
+  }
+}

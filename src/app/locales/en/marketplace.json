@@ -1,0 +1,35 @@
+{
+  "title": "Rewards Store",
+  "subtitle": "Use your money to get rewards",
+  "search": "Search",
+  "purchase": "Purchase",
+  "purchased": "Purchased",
+  "insufficientBalance": "Insufficient balance",
+  "confirmPurchase": "Confirm purchase",
+  "purchaseSuccess": "Purchase completed successfully!",
+  "purchaseError": "Error completing purchase",
+  "myPurchases": "My purchases",
+  "noPurchases": "You haven't purchased any items yet",
+  "noItems": "No items available",
+  "loading": "Loading...",
+  "types": {
+    "video": "Video",
+    "presencialEvent": "In-Person Event",
+    "onlineEvent": "Online Event",
+    "community": "Community"
+  },
+  "details": {
+    "owner": "Owner",
+    "value": "Value",
+    "description": "Description",
+    "videoUrl": "Video link",
+    "eventDate": "Event date",
+    "eventTime": "Time",
+    "eventLocation": "Location",
+    "onlineEventLink": "Event link",
+    "onlineEventTime": "Time",
+    "communityLink": "Community link",
+    "communityName": "Community name"
+  }
+}
+

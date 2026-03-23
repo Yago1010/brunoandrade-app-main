@@ -1,0 +1,9 @@
+scripts/
+node_modules/
+components/ui/gluestack-ui-provider/script.ts
+dist/
+build/
+.expo/
+*.config.js
+metro.config.js
+babel.config.js 

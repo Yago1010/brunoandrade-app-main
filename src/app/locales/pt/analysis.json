@@ -1,0 +1,37 @@
+{
+  "error": {
+    "title": "Erro na Análise",
+    "message": "Ocorreu um erro ao processar sua análise.",
+    "buttons": {
+      "retry": "Tentar novamente",
+      "backToQuiz": "Voltar ao quiz"
+    }
+  },
+  "welcome": {
+    "greeting": "Essa é sua",
+    "title": "Análise da Get Out",
+    "subtitle": "Você chegou até aqui, {{userName}}. Isso mostra coragem e disposição para se conhecer de verdade.\n\nAgora, a Get Out vai organizar cada detalhe da sua história — passado, presente e futuro — para que você tenha clareza sobre quem é, o que sente e para onde pode ir.\n\nEste é o início de uma jornada prática, emocional e transformadora.\nSeja muito bem-vindo(a) ao seu novo processo de autoconhecimento com a Get Out."
+  },
+  "sections": {
+    "personal": "Vida pessoal",
+    "professional": "Vida profissional",
+    "financial": "Vida financeira",
+    "academic": "Vida acadêmica",
+    "social": "Vida social"
+  },
+  "loading": {
+    "steps": {
+      "calculating": "Calculando pontuações das áreas...",
+      "finalizing": "Finalizando análise..."
+    },
+    "motivational": [
+      "Processando sua análise personalizada...",
+      "Analisando seus padrões emocionais...",
+      "Organizando sua jornada de autoconhecimento..."
+    ]
+  },
+  "scientificReferences": {
+    "title": "Nosso embasamento científico",
+    "subtitle": "Pegamos dessas fontes dados e fundamentos para criar o app"
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "defaultYou": "você",
+  "steps": {
+    "name": {
+      "title": "Qual é o seu nome?",
+      "placeholder": "Digite seu nome",
+      "button": "Começar"
+    },
+    "situation": {
+      "title": "Entendendo melhor\na sua situação",
+      "subtitle": "Responda honestamente todas as perguntas",
+      "footer": "Usaremos suas respostas para criar um protocolo que vai mudar a sua vida.",
+      "button": "Vamos começar"
+    },
+    "gender": {
+      "title": "Qual o seu gênero?",
+      "placeholder": "Selecione uma opção"
+    },
+    "lifeDescription": {
+      "title": "Como você descreveria\na sua vida atualmente?",
+      "placeholder": "Selecione uma opção"
+    },
+    "mainReason": {
+      "title": "Qual a razão mais importante\npara você entrar no\nProtocolo Bruce Wayne?",
+      "placeholder": "Selecione uma opção"
+    },
+    "challengeSelect": {
+      "title": "Escolha o seu desafio",
+      "subtitle": "Pense bem antes de escolher...",
+      "infoText": "Você pode mudar de nível durante o protocolo",
+      "button": "Vamos começar",
+      "challenges": {
+        "easy": {
+          "title": "Fácil",
+          "description": "Para quem quer evoluir, mas começar devagar.",
+          "duration": "21 dias"
+        },
+        "medium": {
+          "title": "Médio",
+          "description": "Para obstinados, feito para corajosos.",
+          "duration": "40 dias"
+        },
+        "hard": {
+          "title": "Difícil",
+          "description": "Para quem não aceita ser medíocre.",
+          "duration": "90 dias"
+        }
+      }
+    },
+    "challengeCommitment": {
+      "title": "Compromisso",
+      "button": "Continuar",
+      "line1": {
+        "text": "Você é **corajoso**...",
+        "highlight": "corajoso"
+      },
+      "line2": "Vamos ver se você cumpre com a sua palavra.",
+      "line3": "Dentro do protocolo, não existem finais de semana, feriados e nem desculpas.",
+      "line4": {
+        "text": "Apenas o que **deve** ser feito.",
+        "highlight": "deve"
+      }
+    },
+    "notification": {
+      "title": "Notificação",
+      "line1": "O sistema identificou o seu potencial.",
+      "line2": "Você aceita o desafio, {{name}}?",
+      "button": "Aceitar"
+    },
+    "transformation": {
+      "title": "Transformação",
+      "button": "Continuar",
+      "line1": "Você era apenas mais um na multidão.",
+      "line2": {
+        "text": "A partir de agora você vai parar de viver no **piloto automático**",
+        "highlight": "piloto automático"
+      },
+      "line3": {
+        "text": "Vai se **tornar** outro homem.",
+        "highlight": "tornar"
+      }
+    },
+    "wallpaperSelect": {
+      "title": "Escolha uma tela de bloqueio para marcar a sua jornada...",
+      "subtitle": "Apenas a vitória importa",
+      "button": "Salvar e continuar"
+    },
+    "lastTimeProtagonist": {
+      "title": "Qual foi a última vez que\nvocê se sentiu protagonista\nda sua própria vida?",
+      "placeholder": "Selecione uma opção"
+    },
+    "dailyMotivation": {
+      "title": "O que motiva a sua jornada\ntodos os dias?",
+      "placeholder": "Selecione uma opção"
+    },
+    "harmfulHabits": {
+      "title": "Existem hábitos prejudiciais\nque estão impedindo o\nseu progresso?",
+      "placeholder": "Selecione uma opção"
+    },
+    "testimonial": {
+      "topText": "Depois de 30 dias, você será outro homem. Vencerá as suas dores e se tornará irreconhecível.",
+      "highlight": "30 dias",
+      "name": "Lucca Gadiolli, 20",
+      "text": "Fazer o protocolo Bruce Wayne é uma concorrência desleal, eu pratico faz um ano e minha vida mudou completamente. Antes eu ficava estagnado, ansioso, não via minha vida avançar, o protocolo me fez construir disciplina e virar um homem de verdade.",
+      "button": "Continuar"
+    },
+    "goals": {
+      "title": "Quais são as suas metas?",
+      "placeholder": "Pode escolher mais de uma opção",
+      "subtitle": "Pode escolher mais de uma opção"
+    },
+    "weeklyDistractionHours": {
+      "title": "Quantas horas por semana você perde em distrações?",
+      "placeholder": "Selecione o número de horas",
+      "subtitle": "Redes sociais, masturbação e jogos."
+    },
+    "screenTimePermissionImage": {
+      "title": "Permissão de Screen Time",
+      "text1": "Para entrar no Protocolo Bruce Wayne...",
+      "text2": "Isso deve acabar!",
+      "text3": "Um homem distraído é um homem",
+      "text3Highlight": "frágil",
+      "text4": "Ative as permissões clicando em continuar."
+    },
+    "scientificResearch": {
+      "title": "Pesquisas Científicas",
+      "text1": "Pesquisas científicas mostram que levam",
+      "highlight1": "21 dias",
+      "text2": "para construir um novo hábito e",
+      "highlight2": "60 dias",
+      "text3": "para",
+      "highlight3": "transformar",
+      "text4": "a sua vida",
+      "topic1": "Aumente a sua Energia",
+      "topic2": "Reduza o cansaço",
+      "topic3": "Ganhe força",
+      "referencesTitle": "Pesquisas científicas",
+      "ref1": {
+        "title": "How are habits formed: Modelling ha...",
+        "domain": "psycnet.apa.org"
+      },
+      "ref2": {
+        "title": "Making health habitual: the psyc…..",
+        "domain": "pmc.ncbi.nlm.nih.gov"
+      },
+      "ref3": {
+        "title": "Time to Form a Habit: A Syst...",
+        "domain": "pubmed.ncbi.nlm.nih.gov"
+      },
+      "ref4": {
+        "title": "how long does it really take to form a h...",
+        "domain": "blogs.ucl.ac.uk"
+      },
+      "ref5": {
+        "title": "'Little by Little' Supports Habit Form...",
+        "domain": "nihrecord.nih.gov"
+      },
+      "ref6": {
+        "title": "66 days to build better sleep ha...",
+        "domain": "www.theguardian.com"
+      }
+    },
+    "notificationPermission": {
+      "title": "Ative as permissões para\ncomeçar o protocolo\nBruce Wayne.",
+      "cardTitle": "Notificações",
+      "cardText": "Seja lembrado de suas tarefas dentro do protocolo Bruce Wayne"
+    },
+    "analysis": {
+      "header": "Protocolo Bruce Wayne",
+      "text1": "Analisando seus hábitos atuais...",
+      "text2": "Preparando o seu protocolo...",
+      "text3": "Identificando padrões...",
+      "text4": "Finalizando..."
+    },
+    "currentEvaluation": {
+      "title": "Sua avaliação atual",
+      "subtitle": "Com base nas suas respostas anteriores",
+      "button": "Ver potencial",
+      "energy": "Energia",
+      "focus": "Foco",
+      "anxiety": "Ansiedade",
+      "insecurity": "Insegurança",
+      "strength": "Força",
+      "discipline": "Disciplina"
+    },
+    "potentialResults": {
+      "title": "Seu potencial em {{days}} dias",
+      "subtitle": "Com base nas suas respostas anteriores",
+      "button": "Eu aceito o desafio",
+      "energy": "Energia",
+      "focus": "Foco",
+      "anxiety": "Ansiedade",
+      "insecurity": "Insegurança",
+      "strength": "Força",
+      "discipline": "Disciplina"
+    },
+    "challengeAcceptance": {
+      "title": "Protocolo Bruce Wayne",
+      "button": "Continuar",
+      "group1": {
+        "line1": "A partir de agora você será um profissional."
+      },
+      "group2": {
+        "line1": "Você será intencional em tudo que você faz."
+      },
+      "group3": {
+        "line1": {
+          "text": "Tudo que importa para você é completar os seus desafios diários.",
+          "highlight": "desafios diários"
+        }
+      },
+      "group4": {
+        "line1": "Sem desculpas e nem obstáculos imaginários."
+      },
+      "group5": {
+        "line1": "Tudo que importa é a vitória."
+      }
+    },
+    "prePaywall1": {
+      "title": "Em {{days}} dias, você se tornará o",
+      "subtitle": "O seu destino te espera. Você desbloqueará seu verdadeiro potencial até",
+      "button": "Iniciar protocolo",
+      "benefit1": "Você se sentirá mais motivado e energizado que nunca",
+      "benefit2": "Seu sistema de recompensa por dopamina será renovado",
+      "benefit3": "Sua força física vai melhorar drasticamente",
+      "benefit4": "Sua disciplina será invejável"
+    },
+    "prePaywall2": {
+      "title": "Sua produtividade",
+      "button": "Iniciar protocolo"
+    },
+    "finalResults": {
+      "title": "Seus resultados em {{days}} dias",
+      "subtitle": "Com base nas suas respostas anteriores",
+      "energy": "Energia",
+      "focus": "Foco",
+      "anxiety": "Ansiedade",
+      "insecurity": "Insegurança",
+      "strength": "Força",
+      "discipline": "Disciplina"
+    },
+    "age": {
+      "title": "Qual é a sua idade?",
+      "placeholder": "Para sugerirmos a melhor configuração para você"
+    },
+    "occupation": {
+      "title": "Qual é a sua ocupação atual?",
+      "placeholder": "Selecione uma opção"
+    },
+    "appSelection": {
+      "instruction": "Selecione esses aplicativos na próxima tela",
+      "protocolText": "Isso faz parte do protocolo"
+    }
+  },
+  "options": {
+    "gender": {
+      "male": "Masculino",
+      "female": "Feminino",
+      "other": "Outro"
+    },
+    "lifeDescription": {
+      "fullySatisfied": "Estou plenamente satisfeito",
+      "goodAndImproving": "Estou bem e quero me aprimorar",
+      "moreOrLess": "Estou mais ou menos",
+      "oftenSad": "Costumo ficar triste com frequência\ne raramente me sinto feliz",
+      "needHelp": "Estou no fundo do poço e preciso\nde ajuda"
+    },
+    "mainReason": {
+      "lackMotivation": "Falta de motivação e disciplina",
+      "improveCareer": "Melhorar meus estudos e carreira",
+      "overcomePorn": "Superar vício em pornografia",
+      "gainMuscle": "Ganhar massa muscular e ficar em forma",
+      "becomeImpressive": "Me tornar um {{gender}} impressionante"
+    },
+    "lastTimeProtagonist": {
+      "onlyToday": "Só hoje",
+      "fewWeeksAgo": "Há poucas semanas",
+      "fewMonthsAgo": "Há alguns meses",
+      "soLongDontRemember": "Já faz tanto tempo que não lembro"
+    },
+    "dailyMotivation": {
+      "earnMoney": "Ganhar dinheiro",
+      "avoidBeingFired": "Evitar ser demitido",
+      "supportFamily": "Sustentar minha família",
+      "achieveGoals": "Alcançar os meus objetivos e\nsonhos",
+      "noneOfTheAbove": "Nenhuma das opções"
+    },
+    "goals": {
+      "buyCar": "Comprar um carro",
+      "getInShape": "Ter um shape respeitável",
+      "buildCareer": "Construir uma carreira bem-sucedida",
+      "findLove": "Encontrar o amor da minha vida",
+      "buyHouse": "Comprar uma casa",
+      "makeFamilyProud": "Dar orgulho à minha família"
+    },
+    "harmfulHabits": {
+      "smoking": "Fumar",
+      "masturbation": "Masturbação",
+      "alcohol": "Álcool",
+      "drugs": "Drogas",
+      "noneOfTheAbove": "Nenhuma das opções"
+    },
+    "occupation": {
+      "highSchool": "Estudante do Ensino Médio",
+      "college": "Estudante Universitário",
+      "postGrad": "Pós-Graduado",
+      "softwareDev": "Desenvolvimento de Software",
+      "ceoFounder": "CEO/Fundador",
+      "remoteWorker": "Trabalhador Remoto",
+      "financeOps": "Finanças / Operações / Consultoria",
+      "artContent": "Arte / Conteúdo",
+      "other": "Outro"
+    }
+  },
+  "textInput": {
+    "placeholder": "Digite sua resposta aqui..."
+  },
+  "inputToggle": {
+    "typeText": "Digitar texto",
+    "recordAudio": "Gravar áudio",
+    "chooseInputMethod": "Escolha como deseja responder"
+  },
+  "characterCounter": {
+    "minimumCharacters": "mínimo de caracteres"
+  },
+  "buttons": {
+    "continue": "Continuar",
+    "next": "Continuar",
+    "back": "Voltar"
+  }
+}

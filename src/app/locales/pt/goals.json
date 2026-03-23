@@ -1,0 +1,169 @@
+{
+  "title": "Tarefas",
+  "greeting": "Olá",
+  "subtitle": "Verifique suas tarefas diárias",
+  "tabs": {
+    "today": "Hoje",
+    "todo": "A Fazer",
+    "completed": "Completas"
+  },
+  "headers": {
+    "today": "Tarefas de Hoje",
+    "todo": "Todas as Tarefas", 
+    "completed": "Tarefas Completas"
+  },
+  "form": {
+    "newTask": "Nova Tarefa",
+    "editTask": "Editar Tarefa",
+    "save": "Salvar",
+    "saving": "Salvando...",
+    "title": "Título",
+    "titleRequired": "Título *",
+    "description": "Descrição",
+    "priority": "Prioridade",
+    "dueDate": "Data de Vencimento",
+    "selectPriority": "Selecionar Prioridade",
+    "selectDate": "Selecionar data",
+    "titlePlaceholder": "Digite o título da tarefa...",
+    "descriptionPlaceholder": "Adicione uma descrição (opcional)...",
+    "quickDates": {
+      "today": "Hoje",
+      "tomorrow": "Amanhã",
+      "nextWeek": "Em 1 semana"
+    },
+    "priorities": {
+      "high": "Alta",
+      "medium": "Média", 
+      "low": "Baixa"
+    },
+    "validation": {
+      "titleRequired": "O título da tarefa é obrigatório"
+    }
+  },
+  "stats": {
+    "total": "Total",
+    "completed": "Completas", 
+    "pending": "Pendentes",
+    "progress": "Progresso"
+  },
+    "task": {
+      "overdue": "Atrasada",
+      "completedOn": "Concluída em",
+      "dueOn": "Vence em"
+    },
+  "initialTasks": [
+    {
+      "title": "Pausa consciente",
+      "description": "Tire 5 minutos agora para fechar os olhos, respirar fundo e apenas sentir o seu corpo. Isso irá ajudar a diminuir sua ansiedade durante o dia.",
+      "priority": "low"
+    },
+    {
+      "title": "Pequeno prazer",
+      "description": "Escolha algo que te traga alegria simples. Tomar um café gostoso, ouvir uma música favorita, cuidar de uma planta e faça hoje com consciência (percebendo detalhes, sensações físicas, sem celular).",
+      "priority": "medium"
+    },
+    {
+      "title": "Rotina de cuidado",
+      "description": "Crie um mini-ritual noturno: banho relaxante, alongamento leve e escrever uma frase de gratidão antes de dormir.",
+      "priority": "high"
+    },
+    {
+      "title": "Tarefa de 2 minutos",
+      "description": "Identifique algo que pode ser feito em até 2 minutos (responder um e-mail, organizar um arquivo) e conclua agora.",
+      "priority": "low"
+    },
+    {
+      "title": "Registro de aprendizados",
+      "description": "Ao terminar o expediente, anote 3 coisas que aprendeu ou percebeu hoje no trabalho, se não percebeu, esse é um alerta para começar a observar a sua volta!",
+      "priority": "medium"
+    },
+    {
+      "title": "Projeto-chave",
+      "description": "Dedique uma hora inteira hoje a uma atividade estratégica que realmente faz diferença no seu resultado. Sem interrupções.",
+      "priority": "high"
+    },
+    {
+      "title": "Revisar um gasto",
+      "description": "Olhe apenas uma compra ou despesa recente e reflita: foi necessária ou poderia ter sido evitada?",
+      "priority": "low"
+    },
+    {
+      "title": "Planejamento rápido",
+      "description": "Escreva quanto ainda pretende guardar ou investir até o fim do mês. Um número simples já te dá clareza. (Se não faz ideia desses números, comece pensando em quanto você tem de contas mensais, para ter pelo menos 3x esse valor em uma reserva).",
+      "priority": "medium"
+    },
+    {
+      "title": "Progresso das reservas",
+      "description": "Abra suas caixinhas e registre os saldos atuais. Compare com o mês passado e note sua evolução.",
+      "priority": "high"
+    },
+    {
+      "title": "Curiosidade do dia",
+      "description": "Pesquise hoje uma curiosidade rápida sobre o tema que está estudando e anote em uma frase.",
+      "priority": "low"
+    },
+    {
+      "title": "Revisão relâmpago",
+      "description": "Pegue um conteúdo que já estudou e escreva 3 tópicos principais de memória, sem olhar nas anotações.",
+      "priority": "medium"
+    },
+    {
+      "title": "Sessão estruturada",
+      "description": "Estude por 40 minutos com foco total e, no fim, escreva um resumo em tópicos para fixar melhor.",
+      "priority": "high"
+    },
+    {
+      "title": "Lembrança simples",
+      "description": "Envie hoje uma foto, música ou meme para alguém especial, só para mostrar que lembrou dela.",
+      "priority": "low"
+    },
+    {
+      "title": "Conversa significativa",
+      "description": "Escolha uma pessoa próxima e mande uma mensagem perguntando: \"Como você está de verdade?\".",
+      "priority": "medium"
+    },
+    {
+      "title": "Cultivar vínculos",
+      "description": "Combine uma atividade social concreta esta semana, um encontro, um café ou uma call mais longa.",
+      "priority": "high"
+    }
+  ],
+  "emptyState": {
+    "today": {
+      "title": "Sem tarefas para hoje",
+      "description": "Você não tem tarefas programadas para hoje. Aproveite o seu dia!"
+    },
+    "todo": {
+      "title": "Nenhuma tarefa pendente",
+      "description": "Crie sua primeira tarefa usando o botão + acima"
+    },
+    "tomorrow": {
+      "title": "Sem tarefas para amanhã",
+      "description": "Você não tem tarefas programadas para amanhã."
+    },
+    "completed": {
+      "title": "Nenhuma tarefa concluída",
+      "description": "Suas tarefas concluídas aparecerão aqui."
+    }
+  },
+  "detail": {
+    "title": "Detalhes da Tarefa",
+    "description": "Descrição",
+    "priority": "Prioridade",
+    "status": "Status",
+    "priorityHigh": "Alta",
+    "priorityMedium": "Média",
+    "priorityLow": "Baixa",
+    "completed": "Concluída",
+    "pending": "Pendente"
+  },
+  "confirmModal": {
+    "completeTitle": "Concluir tarefa?",
+    "completeDescription": "Ao concluir esta tarefa, ela será removida da sua lista ativa.",
+    "completeConfirm": "Concluir",
+    "deleteTitle": "Excluir tarefa?",
+    "deleteDescription": "Esta ação não pode ser desfeita. A tarefa será removida permanentemente.",
+    "deleteConfirm": "Excluir",
+    "cancel": "Cancelar"
+  }
+}

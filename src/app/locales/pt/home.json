@@ -1,0 +1,126 @@
+{
+  "menu": {
+    "title": "Histórico",
+    "noHistory": "sem histórico no momento"
+  },
+  "tabs": {
+    "home": "Casa",
+    "target": "Alvo",
+    "profile": "Perfil"
+  },
+  "voice": {
+    "connecting": "Configurando... Aguarde antes de falar",
+    "listening": "Ouvindo",
+    "speaking": "Falando... Toque para pausar",
+    "paused": "Pausado"
+  },
+  "startNewConversation": "Iniciar uma nova conversa",
+  "defaultUserName": "Usuário",
+  "greetingText": "Como você está se\nsentindo hoje?",
+  "analysis": {
+    "title": "Sua análise",
+    "personal": "Vida pessoal",
+    "professional": "Vida profissional",
+    "financial": "Vida financeira",
+    "academic": "Vida acadêmica",
+    "social": "Vida social"
+  },
+  "achievements": {
+    "title": "Suas Conquistas",
+    "emptyState": "Suas conquistas aparecerão aqui em breve"
+  },
+  "preChat": {
+    "title": "Toque na cor que melhor descreve como você se sente agora",
+    "feelings": {
+      "anxious": {
+        "text": "Ansioso",
+        "messages": [
+          "Get Out, tô muito ansioso(a) hoje, o que eu faço?",
+          "Não consigo parar de pensar em mil coisas… pode me ajudar?",
+          "Meu coração tá acelerado e eu não sei por quê. Você pode conversar comigo?",
+          "Como eu posso acalmar essa ansiedade agora?",
+          "Parece que não tô no controle de nada… o que eu faço?",
+          "Get Out, tô nervoso(a) só de imaginar o amanhã. Pode me ouvir?",
+          "Sinto um peso no peito, será que dá pra aliviar falando com você?"
+        ]
+      },
+      "confident": {
+        "text": "Confiante",
+        "messages": [
+          "Get Out, hoje tô cheio(a) de confiança, como posso aproveitar isso?",
+          "Sinto que posso conquistar qualquer coisa… por onde começo?",
+          "Tô confiante, mas tenho medo de perder essa energia. Como mantenho?",
+          "Como usar essa confiança pra algo que importa de verdade?",
+          "Get Out, hoje eu acredito muito em mim. O que posso fazer com isso?",
+          "Tô bem firme nas minhas escolhas, como posso potencializar esse momento?",
+          "Como transformar essa confiança de hoje em resultados duradouros?"
+        ]
+      },
+      "sad": {
+        "text": "Triste",
+        "messages": [
+          "Get Out, tô triste e não sei nem explicar direito… pode me ouvir?",
+          "Parece que nada faz sentido hoje… o que eu faço com essa tristeza?",
+          "Queria entender de onde vem essa dor… pode conversar comigo?",
+          "Tô com vontade de chorar e me sinto sozinho(a). Você pode me acolher?",
+          "Como lidar com essa tristeza que parece não passar?",
+          "Get Out, será que é errado eu me sentir assim tão pra baixo?",
+          "Hoje meu coração tá pesado… você pode me ajudar a aliviar?"
+        ]
+      },
+      "unmotivated": {
+        "text": "Desmotivado",
+        "messages": [
+          "Get Out, hoje não tenho energia pra nada… o que eu faço?",
+          "Me sinto sem vontade até de levantar. Pode me ajudar a mudar isso?",
+          "Como recuperar a motivação quando nada dá vontade?",
+          "Parece que tudo tá sem graça… o que eu posso fazer?",
+          "Get Out, tô desanimado(a) com meus planos. O que você acha?",
+          "Será que tem um jeito de voltar a acreditar em mim quando tô assim?",
+          "Como dar o primeiro passo quando não tenho energia nenhuma?"
+        ]
+      },
+      "happy": {
+        "text": "Alegre",
+        "messages": [
+          "Get Out, tô muito feliz hoje! Como posso aproveitar melhor essa alegria?",
+          "Queria guardar esse momento bom… tem como ancorar ele?",
+          "Sinto meu coração leve. Como espalhar essa alegria?",
+          "Tô alegre sem motivo, só com vontade de dividir com alguém. Posso dividir com você?",
+          "Get Out, alegria também ensina algo? O que será que a minha tá mostrando?",
+          "Como usar essa felicidade pra impulsionar meus sonhos?",
+          "Essa alegria me surpreendeu… como faço pra manter ela por mais tempo?"
+        ]
+      },
+      "insecure": {
+        "text": "Inseguro",
+        "messages": [
+          "Get Out, hoje tô cheio(a) de insegurança. Você pode conversar comigo?",
+          "Não tô acreditando em mim agora… o que eu faço?",
+          "Sinto medo de errar em tudo. Como lido com isso?",
+          "Get Out, por que eu me sinto tão pequeno(a) diante dos outros?",
+          "Hoje parece que nada que eu faço é suficiente. O que você acha?",
+          "Como posso encontrar mais segurança dentro de mim?",
+          "Get Out, e se eu nunca for bom/boa o bastante?"
+        ]
+      }
+    }
+  },
+  "blockedApps": {
+    "title": "Aplicativos bloqueados",
+    "appSingular": "aplicativo bloqueado",
+    "appPlural": "aplicativos bloqueados"
+  },
+  "wakeUpModal": {
+    "title": "Você acordou?",
+    "failureTitle": "Você falhou!",
+    "failureMessage": "Você não acordou a tempo. Seu saldo e recompensas serão mantidos, mas você voltará para o {day1} do protocolo amanhã.",
+    "timerDescription": "Este é o tempo restante que você tem para marcar que acordou e poder liberar as tarefas. Se o tempo acabar, você voltará para o {day1} do protocolo amanhã.",
+    "infoMessage": "Você não acordou a tempo hoje. Por isso, não é possível fazer tarefas hoje. Você voltará para o {day1} do protocolo amanhã.",
+    "buttonWokeUp": "Acordei",
+    "buttonLater": "Depois",
+    "buttonUnderstood": "Entendi",
+    "day1": "Dia 1",
+    "wokeUpOnTime": "acordou a tempo"
+  }
+}

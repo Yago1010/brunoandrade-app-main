@@ -1,0 +1,169 @@
+{
+  "title": "Tasks",
+  "greeting": "Hello",
+  "subtitle": "Check your daily tasks",
+  "tabs": {
+    "today": "Today",
+    "todo": "To Do",
+    "completed": "Completed"
+  },
+  "headers": {
+    "today": "Today's Tasks",
+    "todo": "All Tasks",
+    "completed": "Completed Tasks"
+  },
+  "form": {
+    "newTask": "New Task",
+    "editTask": "Edit Task",
+    "save": "Save",
+    "saving": "Saving...",
+    "title": "Title",
+    "titleRequired": "Title *",
+    "description": "Description",
+    "priority": "Priority",
+    "dueDate": "Due Date",
+    "selectPriority": "Select Priority",
+    "selectDate": "Select date",
+    "titlePlaceholder": "Enter task title...",
+    "descriptionPlaceholder": "Add a description (optional)...",
+    "quickDates": {
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "nextWeek": "In 1 week"
+    },
+    "priorities": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "validation": {
+      "titleRequired": "Task title is required"
+    }
+  },
+  "stats": {
+    "total": "Total",
+    "completed": "Completed",
+    "pending": "Pending", 
+    "progress": "Progress"
+  },
+    "task": {
+      "overdue": "Overdue",
+      "completedOn": "Completed on",
+      "dueOn": "Due on"
+    },
+  "initialTasks": [
+    {
+      "title": "Mindful pause",
+      "description": "Take 5 minutes now to close your eyes, breathe deeply and just feel your body. This will help reduce your anxiety during the day.",
+      "priority": "low"
+    },
+    {
+      "title": "Small pleasure", 
+      "description": "Choose something that brings you simple joy. Have a nice coffee, listen to favorite music, care for a plant and do it mindfully today (noticing details, physical sensations, without phone).",
+      "priority": "medium"
+    },
+    {
+      "title": "Care routine",
+      "description": "Create a mini nighttime ritual: relaxing bath, light stretching and writing a gratitude phrase before sleeping.",
+      "priority": "high"
+    },
+    {
+      "title": "2-minute task",
+      "description": "Identify something that can be done in up to 2 minutes (reply to an email, organize a file) and complete it now.",
+      "priority": "low"
+    },
+    {
+      "title": "Learning log",
+      "description": "At the end of your workday, write down 3 things you learned or noticed today at work. If you didn't notice any, this is an alert to start observing around you!",
+      "priority": "medium"
+    },
+    {
+      "title": "Key project",
+      "description": "Dedicate a full hour today to a strategic activity that really makes a difference in your results. No interruptions.",
+      "priority": "high"
+    },
+    {
+      "title": "Review an expense",
+      "description": "Look at just one recent purchase or expense and reflect: was it necessary or could it have been avoided?",
+      "priority": "low"
+    },
+    {
+      "title": "Quick planning",
+      "description": "Write down how much you still plan to save or invest by the end of the month. A simple number already gives you clarity. (If you have no idea about these numbers, start thinking about how much you have in monthly bills, to have at least 3x that amount in a reserve).",
+      "priority": "medium"
+    },
+    {
+      "title": "Reserve progress",
+      "description": "Open your savings accounts and record current balances. Compare with last month and note your evolution.",
+      "priority": "high"
+    },
+    {
+      "title": "Daily curiosity",
+      "description": "Research today a quick curiosity about the topic you're studying and write it down in one sentence.",
+      "priority": "low"
+    },
+    {
+      "title": "Lightning review",
+      "description": "Take content you've already studied and write 3 main topics from memory, without looking at notes.",
+      "priority": "medium"
+    },
+    {
+      "title": "Structured session",
+      "description": "Study for 40 minutes with total focus and, at the end, write a bullet-point summary to better retain it.",
+      "priority": "high"
+    },
+    {
+      "title": "Simple reminder",
+      "description": "Send today a photo, song or meme to someone special, just to show you remembered them.",
+      "priority": "low"
+    },
+    {
+      "title": "Meaningful conversation",
+      "description": "Choose someone close and send a message asking: \"How are you really doing?\".",
+      "priority": "medium"
+    },
+    {
+      "title": "Cultivate bonds",
+      "description": "Plan a concrete social activity this week, a meeting, coffee or longer call.",
+      "priority": "high"
+    }
+  ],
+  "emptyState": {
+    "today": {
+      "title": "No tasks for today",
+      "description": "You don't have any tasks scheduled for today. Enjoy your day!"
+    },
+    "todo": {
+      "title": "No pending tasks",
+      "description": "Create your first task using the + button above"
+    },
+    "tomorrow": {
+      "title": "No tasks for tomorrow",
+      "description": "You don't have any tasks scheduled for tomorrow."
+    },
+    "completed": {
+      "title": "No completed tasks",
+      "description": "Your completed tasks will appear here."
+    }
+  },
+  "detail": {
+    "title": "Task Details",
+    "description": "Description",
+    "priority": "Priority",
+    "status": "Status",
+    "priorityHigh": "High",
+    "priorityMedium": "Medium",
+    "priorityLow": "Low",
+    "completed": "Completed",
+    "pending": "Pending"
+  },
+  "confirmModal": {
+    "completeTitle": "Complete task?",
+    "completeDescription": "By completing this task, it will be removed from your active list.",
+    "completeConfirm": "Complete",
+    "deleteTitle": "Delete task?",
+    "deleteDescription": "This action cannot be undone. The task will be permanently removed.",
+    "deleteConfirm": "Delete",
+    "cancel": "Cancel"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "title": "Tareas",
+  "greeting": "Hola",
+  "subtitle": "Verifica tus tareas diarias",
+  "tabs": {
+    "today": "Hoy",
+    "todo": "Por Hacer",
+    "completed": "Completadas"
+  },
+  "headers": {
+    "today": "Tareas de Hoy",
+    "todo": "Todas las Tareas",
+    "completed": "Tareas Completadas"
+  },
+  "form": {
+    "newTask": "Nueva Tarea",
+    "editTask": "Editar Tarea",
+    "save": "Guardar",
+    "saving": "Guardando...",
+    "title": "Título",
+    "titleRequired": "Título *",
+    "description": "Descripción",
+    "priority": "Prioridad",
+    "dueDate": "Fecha de Vencimiento",
+    "selectPriority": "Seleccionar Prioridad",
+    "selectDate": "Seleccionar fecha",
+    "titlePlaceholder": "Ingresa el título de la tarea...",
+    "descriptionPlaceholder": "Agrega una descripción (opcional)...",
+    "quickDates": {
+      "today": "Hoy",
+      "tomorrow": "Mañana",
+      "nextWeek": "En 1 semana"
+    },
+    "priorities": {
+      "high": "Alta",
+      "medium": "Media",
+      "low": "Baja"
+    },
+    "validation": {
+      "titleRequired": "El título de la tarea es requerido"
+    }
+  },
+  "stats": {
+    "total": "Total",
+    "completed": "Completadas",
+    "pending": "Pendientes",
+    "progress": "Progreso"
+  },
+    "task": {
+      "overdue": "Atrasada",
+      "completedOn": "Completada el",
+      "dueOn": "Vence el"
+    },
+  "initialTasks": [
+    {
+      "title": "Pausa consciente",
+      "description": "Tómate 5 minutos ahora para cerrar los ojos, respirar profundo y solo sentir tu cuerpo. Esto ayudará a disminuir tu ansiedad durante el día.",
+      "priority": "low"
+    },
+    {
+      "title": "Pequeño placer",
+      "description": "Elige algo que te traiga alegría simple. Tomar un café sabroso, escuchar música favorita, cuidar una planta y hazlo hoy con consciencia (notando detalles, sensaciones físicas, sin celular).",
+      "priority": "medium"
+    },
+    {
+      "title": "Rutina de cuidado",
+      "description": "Crea un mini-ritual nocturno: baño relajante, estiramiento ligero y escribir una frase de gratitud antes de dormir.",
+      "priority": "high"
+    },
+    {
+      "title": "Tarea de 2 minutos",
+      "description": "Identifica algo que se pueda hacer en hasta 2 minutos (responder un email, organizar un archivo) y complétalo ahora.",
+      "priority": "low"
+    },
+    {
+      "title": "Registro de aprendizajes",
+      "description": "Al terminar tu jornada laboral, anota 3 cosas que aprendiste o notaste hoy en el trabajo. ¡Si no notaste nada, esta es una alerta para empezar a observar a tu alrededor!",
+      "priority": "medium"
+    },
+    {
+      "title": "Proyecto clave",
+      "description": "Dedica una hora completa hoy a una actividad estratégica que realmente marque la diferencia en tus resultados. Sin interrupciones.",
+      "priority": "high"
+    },
+    {
+      "title": "Revisar un gasto",
+      "description": "Mira solo una compra o gasto reciente y reflexiona: ¿fue necesario o podría haberse evitado?",
+      "priority": "low"
+    },
+    {
+      "title": "Planificación rápida",
+      "description": "Escribe cuánto aún planeas ahorrar o invertir hasta fin de mes. Un número simple ya te da claridad. (Si no tienes idea de estos números, empieza pensando en cuánto tienes de gastos mensuales, para tener al menos 3x esa cantidad en reserva).",
+      "priority": "medium"
+    },
+    {
+      "title": "Progreso de reservas",
+      "description": "Abre tus cuentas de ahorro y registra los saldos actuales. Compara con el mes pasado y nota tu evolución.",
+      "priority": "high"
+    },
+    {
+      "title": "Curiosidad del día",
+      "description": "Investiga hoy una curiosidad rápida sobre el tema que estás estudiando y anótala en una frase.",
+      "priority": "low"
+    },
+    {
+      "title": "Revisión relámpago",
+      "description": "Toma un contenido que ya estudiaste y escribe 3 temas principales de memoria, sin mirar las notas.",
+      "priority": "medium"
+    },
+    {
+      "title": "Sesión estructurada",
+      "description": "Estudia por 40 minutos con enfoque total y, al final, escribe un resumen en puntos para fijar mejor.",
+      "priority": "high"
+    },
+    {
+      "title": "Recordatorio simple",
+      "description": "Envía hoy una foto, canción o meme a alguien especial, solo para mostrar que te acordaste.",
+      "priority": "low"
+    },
+    {
+      "title": "Conversación significativa",
+      "description": "Elige a una persona cercana y envía un mensaje preguntando: \"¿Cómo estás realmente?\".",
+      "priority": "medium"
+    },
+    {
+      "title": "Cultivar vínculos",
+      "description": "Planifica una actividad social concreta esta semana, un encuentro, café o llamada más larga.",
+      "priority": "high"
+    }
+  ],
+  "emptyState": {
+    "today": {
+      "title": "Sin tareas para hoy",
+      "description": "No tienes tareas programadas para hoy. ¡Disfruta tu día!"
+    },
+    "todo": {
+      "title": "Ninguna tarea pendiente",
+      "description": "Crea tu primera tarea usando el botón + arriba"
+    },
+    "tomorrow": {
+      "title": "Sin tareas para mañana",
+      "description": "No tienes tareas programadas para mañana."
+    },
+    "completed": {
+      "title": "Ninguna tarea completada",
+      "description": "Tus tareas completadas aparecerán aquí."
+    }
+  },
+  "detail": {
+    "title": "Detalles de la Tarea",
+    "description": "Descripción",
+    "priority": "Prioridad",
+    "status": "Estado",
+    "priorityHigh": "Alta",
+    "priorityMedium": "Media",
+    "priorityLow": "Baja",
+    "completed": "Completada",
+    "pending": "Pendiente"
+  },
+  "confirmModal": {
+    "completeTitle": "¿Completar tarea?",
+    "completeDescription": "Al completar esta tarea, será removida de tu lista activa.",
+    "completeConfirm": "Completar",
+    "deleteTitle": "¿Eliminar tarea?",
+    "deleteDescription": "Esta acción no se puede deshacer. La tarea será eliminada permanentemente.",
+    "deleteConfirm": "Eliminar",
+    "cancel": "Cancelar"
+  }
+}
