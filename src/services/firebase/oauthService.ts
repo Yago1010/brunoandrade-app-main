@@ -1,4 +1,6 @@
 import { appleAuth } from "@invertase/react-native-apple-authentication";
+import Constants from "expo-constants";
+import { Platform } from "react-native";
 import {
   signInWithCredential,
   OAuthProvider,
@@ -16,22 +18,39 @@ export interface IOAuthResult {
 
 let googleSignInConfigured = false;
 
+function resolveGoogleWebClientId(): string {
+  return (
+    process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID ||
+    (Constants.expoConfig?.extra as { googleWebClientId?: string } | undefined)
+      ?.googleWebClientId ||
+    "708709298557-1dugbg0pef9fkp8slmd4m47ss79p8udg.apps.googleusercontent.com"
+  );
+}
+
+function resolveGoogleIosClientId(): string {
+  return (
+    process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID ||
+    (Constants.expoConfig?.extra as { googleIosClientId?: string } | undefined)
+      ?.googleIosClientId ||
+    "708709298557-o63uue8knet0taebs2poqlh0fnkirvbb.apps.googleusercontent.com"
+  );
+}
+
 const configureGoogleSignIn = async () => {
   if (googleSignInConfigured) return;
 
-  try {
-    const { GoogleSignin } =
-      await import("@react-native-google-signin/google-signin");
-    GoogleSignin.configure({
-      webClientId:
-        "708709298557-1dugbg0pef9fkp8slmd4m47ss79p8udg.apps.googleusercontent.com",
-      iosClientId:
-        "708709298557-o63uue8knet0taebs2poqlh0fnkirvbb.apps.googleusercontent.com",
-    });
+  const { GoogleSignin } =
+    await import("@react-native-google-signin/google-signin");
 
+  try {
+    GoogleSignin.configure({
+      webClientId: resolveGoogleWebClientId(),
+      iosClientId: resolveGoogleIosClientId(),
+    });
     googleSignInConfigured = true;
-  } catch {
-    //Silently fail
+  } catch (e) {
+    console.warn("[OAuth] GoogleSignin.configure falhou:", e);
+    throw e;
   }
 };
 
@@ -108,16 +127,31 @@ export const oauthService = {
       const { GoogleSignin } =
         await import("@react-native-google-signin/google-signin");
 
-      await GoogleSignin.signIn();
-      const googleUser = await GoogleSignin.getCurrentUser();
-
-      if (!googleUser?.idToken) {
-        throw new Error("Falha ao obter token do Google");
+      if (Platform.OS === "android") {
+        await GoogleSignin.hasPlayServices({
+          showPlayServicesUpdateDialog: true,
+        });
       }
 
-      const googleCredential = GoogleAuthProvider.credential(
-        googleUser.idToken
-      );
+      const signInResult = await GoogleSignin.signIn();
+
+      if (signInResult.type !== "success") {
+        throw new Error("Google Sign-In foi cancelado");
+      }
+
+      let idToken = signInResult.data.idToken;
+      if (!idToken) {
+        const tokens = await GoogleSignin.getTokens();
+        idToken = tokens.idToken;
+      }
+
+      if (!idToken) {
+        throw new Error(
+          "Falha ao obter token do Google. No Android: confira no Firebase Console se o SHA-1 de debug/release do app está cadastrado e se o Web Client ID está correto (EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID)."
+        );
+      }
+
+      const googleCredential = GoogleAuthProvider.credential(idToken);
 
       const userCredential = await signInWithCredential(auth, googleCredential);
       const user = userCredential.user;
@@ -135,6 +169,18 @@ export const oauthService = {
 
       if (error.code === "SIGN_IN_CANCELLED") {
         throw new Error("Google Sign-In foi cancelado");
+      }
+
+      const msg = String(error?.message ?? error ?? "");
+      const isDeveloperError =
+        msg.includes("DEVELOPER_ERROR") ||
+        error?.code === "10" ||
+        error?.code === 10;
+
+      if (Platform.OS === "android" && isDeveloperError) {
+        throw new Error(
+          "Google Sign-In (Android): configuração incompleta. No Firebase Console, abra o app Android com package com.weesoft.protocolobrucewayne e adicione a impressão SHA-1 (e SHA-256) do keystore de debug. No terminal: npm run android:sha. Depois baixe o google-services.json para android/app/ (opcional mas recomendado). Guia: docs/GOOGLE_SIGNIN_ANDROID.md"
+        );
       }
 
       throw error;

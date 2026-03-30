@@ -1,7 +1,10 @@
 import React, { useEffect, useMemo } from "react";
 import { enableScreens } from "react-native-screens";
 
-import { useAuthState } from "../../stores/useFirebaseAuthState";
+import {
+  useAuthState,
+  useFirebaseAuthStore,
+} from "../../stores/useFirebaseAuthState";
 import { daySyncService } from "../../services/timer/daySyncService";
 
 import { AuthNavigator } from "./authNavigator";
@@ -9,12 +12,31 @@ import { NonAuthNavigator } from "./nonAuthNavigator";
 
 enableScreens();
 
-/** Só em __DEV__: após login, abre direto a área autenticada (Home) sem exigir quiz/premium no Firestore. */
 const DEV_SKIP_TO_MAIN =
   __DEV__ && process.env.EXPO_PUBLIC_DEV_MAIN_SCREEN === "true";
 
 export const RootNavigator: React.FC = () => {
   const { isAuthenticated, logout, user, isLoading } = useAuthState();
+
+  useEffect(() => {
+    if (DEV_SKIP_TO_MAIN && !useFirebaseAuthStore.getState().user) {
+      useFirebaseAuthStore.setState({
+        isAuthenticated: true,
+        isLoading: false,
+        user: {
+          id: "dev-user",
+          email: "dev@test.com",
+          name: "Dev User",
+          app_id: "dev-app-id",
+          subscription_active: true,
+          subscription_trial: false,
+          subscription_expires_at: "",
+          quizCompleted: true,
+          isPremium: true,
+        },
+      });
+    }
+  }, []);
 
   const needsQuizOrPremium = useMemo(() => {
     if (!isAuthenticated || !user || isLoading) {
@@ -28,6 +50,7 @@ export const RootNavigator: React.FC = () => {
     if (
       isAuthenticated &&
       user?.id &&
+      user.id !== "dev-user" &&
       user?.quizCompleted &&
       user?.isPremium
     ) {

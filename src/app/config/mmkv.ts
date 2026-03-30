@@ -14,6 +14,7 @@ export const storageKeys = {
   LAST_ACCESS: "lastAccess",
   NAVIGATION_STATE: "navigation-state",
   NAVIGATION_PERSISTENCE: "navigation-persistence-enabled",
+  POST_PURCHASE_ONBOARDING: "postPurchaseOnboardingComplete",
 } as const;
 
 export const zustandMMKVAdapter = {

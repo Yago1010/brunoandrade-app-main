@@ -295,7 +295,40 @@ export const QuizPrePaywall: React.FC<IQuizPrePaywallProps> = ({
     goToPreviousStep();
   };
 
+  const handleDevBypass = async () => {
+    if (hasRedirectedRef.current) return;
+    hasRedirectedRef.current = true;
+
+    try {
+      const { storage } = await import("../../../../app/config/mmkv");
+      storage.delete("hasSeenTaskIntro");
+    } catch {}
+
+    const { useFirebaseAuthStore } = await import(
+      "../../../../stores/useFirebaseAuthState"
+    );
+    useFirebaseAuthStore.setState({
+      isAuthenticated: true,
+      isLoading: false,
+      user: {
+        id: user?.id || "dev-user",
+        email: user?.email || "dev@test.com",
+        name: user?.name || "Dev User",
+        app_id: user?.app_id || "dev-app-id",
+        subscription_active: true,
+        subscription_trial: false,
+        subscription_expires_at: "",
+        quizCompleted: true,
+        isPremium: true,
+      },
+    });
+  };
+
   const handleButtonPress = () => {
+    if (__DEV__) {
+      handleDevBypass();
+      return;
+    }
     showPaywall(() => {
       handlePurchaseSuccess();
     });

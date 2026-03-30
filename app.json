@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Protocolo Bruce Wayne",
-    "slug": "protocolo-bruce-wayne",
+    "slug": "protocolo-bruce-wayne-yago",
     "version": "1.0.27",
     "orientation": "portrait",
     "icon": "./assets/icone.png",
@@ -9,6 +9,7 @@
     "splash": {
       "backgroundColor": "#000000"
     },
+    "scheme": "com.weesoft.protocolobrucewayne",
     "assetBundlePatterns": ["**/*"],
     "fonts": [
       "./assets/fonts/Gebuk-Regular.ttf",
@@ -67,6 +68,7 @@
       "favicon": "./assets/fav.png"
     },
     "plugins": [
+      "expo-dev-client",
       [
         "@react-native-voice/voice",
         {

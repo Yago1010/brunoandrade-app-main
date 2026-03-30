@@ -6,6 +6,7 @@ import {
   AlarmTimeEditScreen,
   DailyJournalScreen,
   HomeScreen,
+  PostPurchaseOnboarding,
   TaskTimerScreen,
 } from "../../features/auth/home";
 import { ManageAppsScreen } from "../../features/auth/manageApps";
@@ -75,6 +76,11 @@ export const AuthNavigator: React.FC<IAuthNavigatorProps> = ({ onLogout }) => {
       }}
       initialRouteName="Home"
     >
+      <Stack.Screen
+        name="PostPurchaseOnboarding"
+        component={PostPurchaseOnboarding}
+        options={{ gestureEnabled: false }}
+      />
       <Stack.Screen name="Home" component={withTabBar(HomeScreen)} />
       <Stack.Screen name="Rewards" component={withTabBar(RewardsScreen)} />
       <Stack.Screen name="Profile" component={withTabBar(ProfileScreen)} />

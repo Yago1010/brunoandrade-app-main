@@ -1,5 +1,4 @@
 import { Asset } from "expo-asset";
-import * as Font from "expo-font";
 import { useState, useCallback, useEffect } from "react";
 
 import { ASSETS } from "../../../app/constants/assets";
@@ -28,7 +27,7 @@ export const useAssetPreload = () => {
     const result: IPreloadResult = {
       success: true,
       loaded: 0,
-      total: PRELOAD_ASSETS.length + 1,
+      total: PRELOAD_ASSETS.length,
       errors: [],
     };
 
@@ -49,20 +48,7 @@ export const useAssetPreload = () => {
       }
     });
 
-    const fontPromise = Font.loadAsync({
-      "Gebuk-Regular": ASSETS.fonts.gebukRegular,
-    })
-      .then(() => {
-        result.loaded++;
-      })
-      .catch((error) => {
-        const errorMessage =
-          error instanceof Error ? error.message : "Unknown error";
-        result.errors.push(`Font loading error: ${errorMessage}`);
-        result.success = false;
-      });
-
-    await Promise.allSettled([...assetPromises, fontPromise]);
+    await Promise.allSettled([...assetPromises]);
 
     setState({
       isLoading: false,

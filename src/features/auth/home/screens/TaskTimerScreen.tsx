@@ -15,6 +15,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ASSETS } from "../../../../app/constants/assets";
+import { storage } from "../../../../app/config/mmkv";
 import { completedDaysService } from "../../../../services/firebase/completedDaysService";
 import { firestoreService } from "../../../../services/firebase/firestoreService";
 import {
@@ -270,6 +271,16 @@ export const TaskTimerScreen: React.FC = () => {
       navigation.navigate("Home" as never);
     } catch (error) {
       console.error("Error completing task:", error);
+      try {
+        const today = getLocalDateString();
+        const key = `localCompletedTasks_${today}`;
+        const existing = storage.getString(key);
+        const tasks: string[] = existing ? JSON.parse(existing) : [];
+        if (!tasks.includes(protocol.id)) {
+          tasks.push(protocol.id);
+          storage.set(key, JSON.stringify(tasks));
+        }
+      } catch {}
       navigation.navigate("Home" as never);
     } finally {
       isCompletingRef.current = false;

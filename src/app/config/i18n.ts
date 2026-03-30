@@ -6,7 +6,9 @@ import en from "../locales/en";
 import es from "../locales/es";
 import pt from "../locales/pt";
 
-const normalizeLanguage = (locale: string): string => {
+const normalizeLanguage = (locale?: string): string => {
+  if (!locale) return "pt";
+
   const supportedLanguages = ["pt", "en", "es"];
   const baseLanguage = locale.toLowerCase().split("-")[0];
 
@@ -24,14 +26,18 @@ const normalizeLanguage = (locale: string): string => {
     return normalizedLocale;
   }
 
-  if (baseLanguage && supportedLanguages.includes(baseLanguage)) {
+  if (supportedLanguages.includes(baseLanguage)) {
     return baseLanguage;
   }
 
   return "pt";
 };
 
-const deviceLanguage = normalizeLanguage(Localization.locale);
+// ✅ CORRETO PARA EXPO SDK NOVO
+const locales = Localization.getLocales();
+const deviceLocale = locales?.[0]?.languageTag || "pt";
+
+const deviceLanguage = normalizeLanguage(deviceLocale);
 
 const resources = {
   pt: { translation: pt },

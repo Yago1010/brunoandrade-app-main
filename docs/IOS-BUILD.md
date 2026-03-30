@@ -2,7 +2,41 @@
 
 Este app usa **módulos nativos** (MMKV, voz, compras, etc.), então precisa de **projeto nativo** (`pasta ios/`) ou build na nuvem com **EAS**.
 
-> **Windows:** não dá para compilar iOS localmente (falta Xcode). Use um **Mac** ou **EAS Build** na nuvem.
+---
+
+## 0) Windows — como fazer iOS funcionar (obrigatório: nuvem)
+
+No **Windows**, o Expo **não cria** a pasta `ios/` e **`expo run:ios` não existe**. Isso é limitação da Apple (só Xcode no macOS).
+
+Fluxo que funciona no seu PC:
+
+1. Instalar dependências (inclui `eas-cli`):
+
+   ```powershell
+   npm install
+   ```
+
+2. Entrar na conta Expo:
+
+   ```powershell
+   npm run eas:login
+   ```
+
+3. Build iOS nos servidores da Expo (recomendado para testar primeiro):
+
+   ```powershell
+   npm run build:ios:preview
+   ```
+
+4. No site do EAS, baixe o **.ipa** e instale no iPhone (registro do dispositivo / perfil interno conforme o fluxo do Expo).
+
+**Produção / TestFlight:**
+
+```powershell
+npm run build:ios
+```
+
+> No PowerShell, use `;` em vez de `&&` (ex.: `cd ios; pod install`). O `pod install` só faz sentido **no Mac**, depois do prebuild iOS.
 
 ---
 
@@ -12,7 +46,7 @@ Este app usa **módulos nativos** (MMKV, voz, compras, etc.), então precisa de 
 
 ```bash
 npm install
-npx expo prebuild --platform ios
+npm run prebuild:ios
 ```
 
 Ou, limpando a pasta nativa antes:
@@ -23,8 +57,16 @@ npm run prebuild:ios:clean
 
 ### Instalar pods
 
+**Bash / Mac / Linux:**
+
 ```bash
 cd ios && pod install && cd ..
+```
+
+**PowerShell (só Mac, se estiver usando PowerShell):**
+
+```powershell
+cd ios; pod install; cd ..
 ```
 
 ### Subir o app
@@ -73,6 +115,8 @@ npm run build:ios:preview
 ```bash
 npm run build:ios:dev
 ```
+
+(O projeto usa `npx eas-cli` via `npm`; não precisa instalar `eas` global.)
 
 ---
 

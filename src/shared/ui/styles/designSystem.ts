@@ -111,15 +111,15 @@ const colors = {
 
 const typography = {
   fontFamily: {
-    primary: "Onest",
-    fallback: "Inter",
-    primaryLight: "Onest-Light",
-    primaryRegular: "Onest-Regular",
-    primaryMedium: "Onest-Medium",
-    primarySemiBold: "Onest-SemiBold",
-    primaryBold: "Onest-Bold",
-    primaryExtraBold: "Onest-ExtraBold",
-    rubikRegular: "Rubik-Regular",
+    primary: "AvenirNext-Regular",
+    fallback: "AvenirNext-Regular",
+    primaryLight: "AvenirNext-Light",
+    primaryRegular: "AvenirNext-Regular",
+    primaryMedium: "AvenirNext-Medium",
+    primarySemiBold: "AvenirNext-DemiBold",
+    primaryBold: "AvenirNext-Bold",
+    primaryExtraBold: "AvenirNext-Heavy",
+    rubikRegular: "AvenirNext-Regular",
     gebukRegular: "Gebuk-Regular",
   },
   weights: {
@@ -169,63 +169,63 @@ const typography = {
       fontWeight: 700,
       lineHeight: 1.2,
       letterSpacing: -0.5,
-      fontFamily: "Onest-Bold",
+      fontFamily: "AvenirNext-Bold",
     },
     heading2: {
       fontSize: 28,
       fontWeight: 600,
       lineHeight: 1.3,
       letterSpacing: -0.5,
-      fontFamily: "Onest-SemiBold",
+      fontFamily: "AvenirNext-DemiBold",
     },
     heading3: {
       fontSize: 24,
       fontWeight: 600,
       lineHeight: 1.3,
       letterSpacing: 0,
-      fontFamily: "Onest-SemiBold",
+      fontFamily: "AvenirNext-DemiBold",
     },
     heading4: {
       fontSize: 20,
       fontWeight: 500,
       lineHeight: 1.4,
       letterSpacing: 0,
-      fontFamily: "Onest-Medium",
+      fontFamily: "AvenirNext-Medium",
     },
     heading5: {
       fontSize: 18,
       fontWeight: 500,
       lineHeight: 1.4,
       letterSpacing: 0,
-      fontFamily: "Onest-Medium",
+      fontFamily: "AvenirNext-Medium",
     },
     body: {
       fontSize: 14,
       fontWeight: 400,
       lineHeight: 1.5,
       letterSpacing: 0,
-      fontFamily: "Onest-Regular",
+      fontFamily: "AvenirNext-Regular",
     },
     bodyLarge: {
       fontSize: 16,
       fontWeight: 400,
       lineHeight: 1.5,
       letterSpacing: 0,
-      fontFamily: "Onest-Regular",
+      fontFamily: "AvenirNext-Regular",
     },
     bodySmall: {
       fontSize: 12,
       fontWeight: 400,
       lineHeight: 1.5,
       letterSpacing: 0,
-      fontFamily: "Onest-Regular",
+      fontFamily: "AvenirNext-Regular",
     },
     caption: {
       fontSize: 12,
       fontWeight: 400,
       lineHeight: 1.4,
       letterSpacing: 0.5,
-      fontFamily: "Onest-Regular",
+      fontFamily: "AvenirNext-Regular",
     },
     overline: {
       fontSize: 10,
@@ -233,7 +233,7 @@ const typography = {
       lineHeight: 1.5,
       letterSpacing: 1,
       textTransform: "uppercase" as const,
-      fontFamily: "Onest-SemiBold",
+      fontFamily: "AvenirNext-DemiBold",
     },
     button: {
       fontSize: 14,
@@ -241,7 +241,7 @@ const typography = {
       lineHeight: 1.5,
       letterSpacing: 0.5,
       textTransform: "uppercase" as const,
-      fontFamily: "Onest-SemiBold",
+      fontFamily: "AvenirNext-DemiBold",
     },
     link: {
       fontSize: 14,
@@ -249,7 +249,7 @@ const typography = {
       lineHeight: 1.5,
       letterSpacing: 0,
       textDecorationLine: "underline" as const,
-      fontFamily: "Onest-Medium",
+      fontFamily: "AvenirNext-Medium",
     },
   },
 } as const;
@@ -305,9 +305,9 @@ const borderRadius = {
 } as const;
 
 const fonts = {
-  regular: "Rubik",
-  medium: "Rubik-Medium",
-  bold: "Rubik-Bold",
+  regular: "AvenirNext-Regular",
+  medium: "AvenirNext-Medium",
+  bold: "AvenirNext-Bold",
 };
 
 const borders = {

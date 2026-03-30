@@ -1,4 +1,5 @@
 import React from "react";
+import { Alert } from "react-native";
 
 import { ASSETS } from "../../../../app/constants/assets";
 import { useOAuthAuth } from "../../auth/hooks/useOAuthAuth";
@@ -19,31 +20,22 @@ export const WelcomeScreen: React.FC<IWelcomeScreenProps> = ({
       await authenticateWithOAuth(
         "apple",
         () => {
-          //Silently fail
+          // Silently fail
         },
         () => {
           onNavigateToOnboarding();
         }
       );
-    } catch {
-      //Silently fail
+    } catch (err) {
+      const message =
+        err instanceof Error ? err.message : t("common.errors.authError");
+      Alert.alert(t("common.messages.error"), message);
     }
   };
 
+  // Agora o botão Google pula a autenticação
   const handleGooglePress = async () => {
-    try {
-      await authenticateWithOAuth(
-        "google",
-        () => {
-          //Silently fail
-        },
-        () => {
-          onNavigateToOnboarding();
-        }
-      );
-    } catch {
-      //Silently fail
-    }
+    onNavigateToOnboarding();
   };
 
   const isLoading = isOAuthLoading;

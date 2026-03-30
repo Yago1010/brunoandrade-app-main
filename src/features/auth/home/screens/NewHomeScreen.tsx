@@ -17,17 +17,11 @@ import {
   Modal,
   Pressable,
 } from "react-native";
-import { Gesture, GestureDetector } from "react-native-gesture-handler";
-import AnimatedReanimated, {
-  useAnimatedStyle,
-  useSharedValue,
-  withSpring,
-  runOnJS,
-  useAnimatedReaction,
-} from "react-native-reanimated";
+import { TouchableOpacity as GestureTouchableOpacity } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { db } from "../../../../app/config/firebase";
+import { storage } from "../../../../app/config/mmkv";
 import { ASSETS } from "../../../../app/constants/assets";
 import type { AuthStackParamList } from "../../../../app/navigation/navigationTypes";
 import { imageCache } from "../../../../services/cache/imageCache";
@@ -60,10 +54,11 @@ const GAPS_TOTAL = 24;
 const AVAILABLE_WIDTH = SCREEN_WIDTH - PADDING_HORIZONTAL - GAPS_TOTAL;
 const ALARM_CARD_WIDTH_PX = 164;
 const ALARM_CARD_WIDTH_PERCENT = (ALARM_CARD_WIDTH_PX / AVAILABLE_WIDTH) * 100;
-const SWIPE_THRESHOLD = 160;
 
-interface SwipeableTaskCardProps {
-  protocol: IProtocol;
+/** Same key as PostPurchaseOnboarding — first tap on any day-1 task opens intro flow */
+const HAS_SEEN_TASK_INTRO_KEY = "hasSeenTaskIntro";
+
+interface HomeTaskCardProps {
   isCompleted: boolean;
   hasActiveTimer: boolean;
   displayTime: string;
@@ -78,8 +73,7 @@ interface SwipeableTaskCardProps {
   t: (key: string) => string;
 }
 
-const SwipeableTaskCard: React.FC<SwipeableTaskCardProps> = ({
-  protocol,
+const HomeTaskCard: React.FC<HomeTaskCardProps> = ({
   isCompleted,
   hasActiveTimer,
   displayTime,
@@ -93,9 +87,6 @@ const SwipeableTaskCard: React.FC<SwipeableTaskCardProps> = ({
   onPress,
   t,
 }) => {
-  const translateX = useSharedValue(0);
-  const isSwiped = useSharedValue(false);
-  const [isButtonVisible, setIsButtonVisible] = useState(false);
   const [cachedImageUrl, setCachedImageUrl] = useState<string | null>(null);
 
   useEffect(() => {
@@ -111,64 +102,6 @@ const SwipeableTaskCard: React.FC<SwipeableTaskCardProps> = ({
     loadCachedImage();
   }, [imageUrl]);
 
-  useAnimatedReaction(
-    () => translateX.value,
-    (current) => {
-      const opacity = current / SWIPE_THRESHOLD;
-      runOnJS(setIsButtonVisible)(opacity > 0.1);
-    }
-  );
-
-  const panGesture = Gesture.Pan()
-    .activeOffsetX([10, -10])
-    .failOffsetY([-10, 10])
-    .onUpdate((e) => {
-      if (!isCompleted) {
-        if (e.translationX > 0) {
-          translateX.value = Math.min(e.translationX, SWIPE_THRESHOLD);
-        } else if (isSwiped.value && e.translationX < 0) {
-          translateX.value = Math.max(SWIPE_THRESHOLD + e.translationX, 0);
-        }
-      }
-    })
-    .onEnd((e) => {
-      if (!isCompleted) {
-        if (e.translationX > 0 && !isSwiped.value) {
-          translateX.value = withSpring(SWIPE_THRESHOLD);
-          isSwiped.value = true;
-        } else if (isSwiped.value && e.translationX < -SWIPE_THRESHOLD * 0.3) {
-          translateX.value = withSpring(0);
-          isSwiped.value = false;
-        } else if (isSwiped.value) {
-          translateX.value = withSpring(SWIPE_THRESHOLD);
-        } else {
-          translateX.value = withSpring(0);
-        }
-      }
-    });
-
-  const cardAnimatedStyle = useAnimatedStyle(() => {
-    return {
-      transform: [{ translateX: translateX.value }],
-    };
-  });
-
-  const buttonAnimatedStyle = useAnimatedStyle(() => {
-    const buttonOpacity = translateX.value / SWIPE_THRESHOLD;
-    const opacity = Math.max(0, Math.min(1, buttonOpacity));
-    return {
-      opacity,
-    };
-  });
-
-  const handleButtonPress = () => {
-    if (isButtonVisible) {
-      onPress();
-      translateX.value = 0;
-      isSwiped.value = false;
-    }
-  };
-
   return (
     <Animated.View
       style={[
@@ -181,96 +114,75 @@ const SwipeableTaskCard: React.FC<SwipeableTaskCardProps> = ({
         },
       ]}
     >
-      <View style={styles.swipeContainer}>
-        {!isCompleted && (
-          <AnimatedReanimated.View
-            style={[styles.swipeActionButton, buttonAnimatedStyle]}
-            pointerEvents={isButtonVisible ? "auto" : "none"}
-          >
-            <TouchableOpacity
-              onPress={handleButtonPress}
-              activeOpacity={0.8}
-              style={styles.swipeActionButtonTouchable}
-              disabled={!isButtonVisible}
-            >
-              <View style={styles.swipeActionContent}>
-                <Ionicons name="checkmark" size={20} color="#010102" />
-                <Text style={styles.swipeActionText}>Fazer</Text>
-              </View>
-            </TouchableOpacity>
-          </AnimatedReanimated.View>
-        )}
-
-        <GestureDetector gesture={panGesture}>
-          <AnimatedReanimated.View
-            style={[cardAnimatedStyle, { width: "100%" }]}
-          >
+      <GestureTouchableOpacity
+        activeOpacity={0.88}
+        onPress={onPress}
+        disabled={isCompleted}
+        style={styles.taskCardTouchable}
+      >
+        <View
+          style={[styles.taskCard, isCompleted && styles.taskCardCompleted]}
+        >
+          {imageUrl && (
+            <Image
+              source={{ uri: cachedImageUrl || imageUrl }}
+              style={styles.taskImage}
+              resizeMode="cover"
+            />
+          )}
+          <View style={styles.taskCardOverlay} />
+          <View style={styles.taskCardContent}>
             <View
-              style={[styles.taskCard, isCompleted && styles.taskCardCompleted]}
+              style={[
+                styles.taskTimeBadge,
+                hasActiveTimer && styles.taskTimeBadgeInProgress,
+                isCompleted && styles.taskTimeBadgeCompleted,
+              ]}
             >
-              {imageUrl && (
-                <Image
-                  source={{ uri: cachedImageUrl || imageUrl }}
-                  style={styles.taskImage}
-                  resizeMode="cover"
-                />
-              )}
-              <View style={styles.taskCardOverlay} />
-              <View style={styles.taskCardContent}>
-                <View
-                  style={[
-                    styles.taskTimeBadge,
-                    hasActiveTimer && styles.taskTimeBadgeInProgress,
-                    isCompleted && styles.taskTimeBadgeCompleted,
-                  ]}
-                >
-                  <Ionicons
-                    name={isCompleted ? "checkmark" : "time-outline"}
-                    size={12}
-                    color="#FFFFFF"
-                  />
-                  <Text style={styles.taskTimeText}>
-                    {isCompleted
-                      ? t("common.taskTimer.completedLabel")
-                      : displayTime}
-                  </Text>
-                </View>
-                <Text style={styles.taskTitle}>{title}</Text>
-                <Text style={styles.taskDescription}>{description}</Text>
-                {!isCompleted && (
-                  <View style={styles.completedBadge}>
-                    {hasActiveTimer ? (
-                      <>
-                        <Ionicons name="time" size={16} color="#CCCCCC" />
-                        <Text
-                          style={[styles.completedText, { color: "#CCCCCC" }]}
-                        >
-                          {t("common.home.status.inProgress")}
-                        </Text>
-                      </>
-                    ) : (
-                      <>
-                        <Ionicons name="checkmark" size={16} color="#FFFFFF" />
-                        <Text style={styles.completedText}>
-                          {t("common.home.status.todo")}
-                        </Text>
-                      </>
-                    )}
-                  </View>
+              <Ionicons
+                name={isCompleted ? "checkmark" : "time-outline"}
+                size={12}
+                color="#FFFFFF"
+              />
+              <Text style={styles.taskTimeText}>
+                {isCompleted
+                  ? t("common.taskTimer.completedLabel")
+                  : displayTime}
+              </Text>
+            </View>
+            <Text style={styles.taskTitle}>{title}</Text>
+            <Text style={styles.taskDescription}>{description}</Text>
+            {!isCompleted && (
+              <View style={styles.completedBadge}>
+                {hasActiveTimer ? (
+                  <>
+                    <Ionicons name="time" size={16} color="#CCCCCC" />
+                    <Text
+                      style={[styles.completedText, { color: "#CCCCCC" }]}
+                    >
+                      {t("common.home.status.inProgress")}
+                    </Text>
+                  </>
+                ) : (
+                  <>
+                    <Ionicons name="checkmark" size={16} color="#FFFFFF" />
+                    <Text style={styles.completedText}>
+                      {t("common.home.status.todo")}
+                    </Text>
+                  </>
                 )}
               </View>
-            </View>
-          </AnimatedReanimated.View>
-        </GestureDetector>
-      </View>
+            )}
+          </View>
+        </View>
+      </GestureTouchableOpacity>
     </Animated.View>
   );
 };
 
 export const NewHomeScreen: React.FC = () => {
   const { top } = useSafeAreaInsets();
-  const navigation =
-    useNavigation<NavigationProp<AuthStackParamList, "TaskTimer">>();
+  const navigation = useNavigation<NavigationProp<AuthStackParamList>>();
   const { user } = useAuthState();
   const { t } = useI18n();
   const [protocols, setProtocols] = useState<IProtocol[]>([]);
@@ -689,8 +601,34 @@ export const NewHomeScreen: React.FC = () => {
 
   const handleTaskPress = useCallback(
     (protocol: IProtocol) => {
-      if (!hasWokeUp) {
-        checkWakeUpStatus();
+      const hasSeenTaskIntro =
+        storage.getBoolean(HAS_SEEN_TASK_INTRO_KEY) === true;
+
+      if (currentDay === 1 && !hasSeenTaskIntro) {
+        navigation.navigate("PostPurchaseOnboarding");
+        return;
+      }
+
+      /** No dia 1, depois das 4 telas do intro, o utilizador ainda pode não ter
+       *  `hasWokeUp` no estado — sem isto o toque ficava preso no modal e não abria o timer. */
+      const allowOpenTaskWithoutWakeOnDay1 =
+        currentDay === 1 && hasSeenTaskIntro;
+
+      if (!hasWokeUp && !allowOpenTaskWithoutWakeOnDay1) {
+        void (async () => {
+          await checkWakeUpStatus();
+          if (!user?.id) return;
+          try {
+            const wokeUp = await checkIfUserWokeUp(user.id);
+            const sawFailure = await checkIfUserSawFailure(user.id);
+            if (!wokeUp && !sawFailure) {
+              setWokeUpModalVisible(true);
+            }
+          } catch (e) {
+            console.error("handleTaskPress wake check:", e);
+            setWokeUpModalVisible(true);
+          }
+        })();
         return;
       }
 
@@ -710,7 +648,15 @@ export const NewHomeScreen: React.FC = () => {
         navigation.navigate("TaskTimer", { protocol });
       }
     },
-    [navigation, isAfter23h, t, hasWokeUp, checkWakeUpStatus]
+    [
+      navigation,
+      isAfter23h,
+      t,
+      hasWokeUp,
+      checkWakeUpStatus,
+      currentDay,
+      user?.id,
+    ]
   );
 
   const handleWokeUp = useCallback(async () => {
@@ -1064,9 +1010,8 @@ export const NewHomeScreen: React.FC = () => {
               const zIndex = filteredProtocols.length - index;
 
               return (
-                <SwipeableTaskCard
+                <HomeTaskCard
                   key={protocol.id}
-                  protocol={protocol}
                   isCompleted={isCompleted}
                   hasActiveTimer={hasActiveTimer}
                   displayTime={displayTime}
@@ -1245,11 +1190,8 @@ const styles = StyleSheet.create({
     left: 20,
     right: 20,
   },
-  swipeContainer: {
-    flexDirection: "row",
-    alignItems: "center",
-    overflow: "visible",
-    position: "relative",
+  taskCardTouchable: {
+    width: "100%",
   },
   loadingText: {
     color: "#FFFFFF",
@@ -1495,39 +1437,6 @@ const styles = StyleSheet.create({
     fontWeight: "600",
     fontSize: 12,
     color: "#FFFFFF",
-  },
-  swipeActionButton: {
-    position: "absolute",
-    left: 5,
-    top: 52.5,
-    width: 140,
-    height: 75,
-    backgroundColor: "#FFFFFF",
-    justifyContent: "center",
-    alignItems: "center",
-    borderRadius: 7,
-    borderWidth: 3,
-    borderColor: "#010102",
-    zIndex: 10,
-  },
-  swipeActionButtonTouchable: {
-    width: "100%",
-    height: "100%",
-    justifyContent: "center",
-    alignItems: "center",
-  },
-  swipeActionContent: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 8,
-  },
-  swipeActionText: {
-    fontFamily: "Avenir Next",
-    fontWeight: "600",
-    fontStyle: "normal",
-    fontSize: 20,
-    letterSpacing: 0,
-    color: "#010102",
   },
   modalOverlay: {
     flex: 1,

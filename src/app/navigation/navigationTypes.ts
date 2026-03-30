@@ -5,6 +5,7 @@ export type NonAuthStackParamList = {
 };
 
 export type AuthStackParamList = {
+  PostPurchaseOnboarding: undefined;
   Home: undefined;
   Rewards: undefined;
   Profile: undefined;

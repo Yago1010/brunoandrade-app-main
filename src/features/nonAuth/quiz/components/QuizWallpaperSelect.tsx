@@ -13,6 +13,7 @@ import {
   Alert,
   Animated,
   Easing,
+  Platform,
 } from "react-native";
 import styled from "styled-components";
 
@@ -221,71 +222,34 @@ export const QuizWallpaperSelect: React.FC<IQuizWallpaperSelectProps> = ({
         }
       }
 
-      let wallpaperUri: string | null = null;
       let finalUri: string | null = null;
-
-      try {
-        const wallpaperAsset = Asset.fromModule(WALLPAPERS[currentIndex]);
-
-        if (!wallpaperAsset.downloaded) {
-          await wallpaperAsset.downloadAsync();
-        }
-
-        wallpaperUri = wallpaperAsset.localUri || wallpaperAsset.uri || null;
-      } catch {
-      }
-
-      if (!wallpaperUri) {
-        try {
-          const assetSource = Image.resolveAssetSource(
-            WALLPAPERS[currentIndex]
-          );
-          if (assetSource && assetSource.uri) {
-            wallpaperUri = assetSource.uri;
-          }
-        } catch {
-          //Silently fail
-        }
-      }
-
-      if (!wallpaperUri) {
-        throw new Error("Não foi possível obter o URI do wallpaper");
-      }
-
       const fileUri = `${FileSystem.documentDirectory}wallpaper_${currentIndex}_${Date.now()}.png`;
 
-      try {
-        const downloadResult = await FileSystem.downloadAsync(
-          wallpaperUri,
-          fileUri
-        );
+      const wallpaperAsset = Asset.fromModule(WALLPAPERS[currentIndex]);
+      await wallpaperAsset.downloadAsync();
 
-        if (!downloadResult || !downloadResult.uri) {
-          throw new Error("Download result is null or missing URI");
+      const localUri = wallpaperAsset.localUri;
+
+      if (localUri) {
+        await FileSystem.copyAsync({ from: localUri, to: fileUri });
+        finalUri = fileUri;
+      } else {
+        let httpUri = wallpaperAsset.uri;
+        if (!httpUri) {
+          const resolved = Image.resolveAssetSource(WALLPAPERS[currentIndex]);
+          httpUri = resolved?.uri;
         }
-
+        if (!httpUri) {
+          throw new Error("Não foi possível obter o URI do wallpaper");
+        }
+        if (Platform.OS === "android" && httpUri.includes("127.0.0.1")) {
+          httpUri = httpUri.replace("127.0.0.1", "10.0.2.2");
+        }
+        const downloadResult = await FileSystem.downloadAsync(httpUri, fileUri);
+        if (!downloadResult?.uri) {
+          throw new Error("Falha ao baixar o wallpaper");
+        }
         finalUri = downloadResult.uri;
-      } catch {
-        if (wallpaperUri.startsWith("file://")) {
-          const localPath = wallpaperUri.replace("file://", "");
-          const fileInfo = await FileSystem.getInfoAsync(localPath);
-
-          if (fileInfo.exists) {
-            const fileContent = await FileSystem.readAsStringAsync(localPath, {
-              encoding: FileSystem.EncodingType.Base64,
-            });
-
-            await FileSystem.writeAsStringAsync(fileUri, fileContent, {
-              encoding: FileSystem.EncodingType.Base64,
-            });
-
-            finalUri = fileUri;
-          } else {
-            throw new Error("Source file does not exist");
-          }
-        } else {
-          throw downloadError;
-        }
       }
 
       if (!finalUri) {

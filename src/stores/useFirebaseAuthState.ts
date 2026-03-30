@@ -112,6 +112,13 @@ export const useAuthState = () => {
         if (firebaseUser) {
           await useFirebaseAuthStore.getState().refreshUser();
         } else {
+          const current = useFirebaseAuthStore.getState();
+          if (current.user?.id === "dev-user") {
+            if (!isInitialized) {
+              setIsInitialized(true);
+            }
+            return;
+          }
           useFirebaseAuthStore.setState({
             isAuthenticated: false,
             user: null,
