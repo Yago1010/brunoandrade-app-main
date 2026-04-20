@@ -1,10 +1,20 @@
-# Froide - App de Questionário Psicológico
+# Protocolo Bruce Wayne (Froide)
 
-Um aplicativo React Native para questionários psicológicos com sistema de análise personalizada e suporte a múltiplos idiomas.
+Aplicativo mobile (React Native + Expo) para ajudar usuários a recuperar foco, reduzir distrações digitais e construir consistência diária por meio de um protocolo guiado e gamificado.
 
-## 🎯 O que é?
+## 🎯 Qual problema o app resolve?
 
-App mobile que guia usuários através de questionários psicológicos detalhados, permitindo análise de padrões comportamentais e emocionais. Inclui sistema de autenticação, dashboard personalizado e internacionalização completa.
+Muitas pessoas sabem que estão distraídas, procrastinando e com dificuldade para manter rotina, mas não conseguem transformar isso em ação prática no dia a dia.
+
+O Protocolo Bruce Wayne resolve isso com 3 pilares:
+
+- **Diagnóstico inicial guiado** para entender perfil, hábitos e bloqueios comportamentais
+- **Execução diária estruturada** com tarefas temporizadas e rotina progressiva por “dias”
+- **Ambiente de foco protegido** com bloqueio de apps durante sessões críticas (Screen Time / Device Activity)
+
+Resultado esperado: menos dispersão, mais consistência e progresso mensurável em hábitos de foco.
+
+---
 
 ## 🚀 Quick Start
 
@@ -20,120 +30,88 @@ npm run android
 
 # Rodar no iOS
 npm run ios
-```
 
-## 🛠️ Tecnologias Principais
-
-- **React Native** + **Expo 52** - Framework mobile
-- **TypeScript** - Tipagem forte obrigatória
-- **Styled Components** - Estilos organizados
-- **Zustand** - Gerenciamento de estado
-- **React Hook Form + Zod** - Formulários e validação
-- **i18next** - Internacionalização (PT, EN, ES)
-- **MMKV** - Storage rápido
-- **React Navigation** - Navegação entre telas
-
-## 📱 Funcionalidades
-
-### 🔐 **Autenticação**
-
-- Login/cadastro com validação
-- Recuperação de senha
-- Dashboard personalizado
-
-### 📝 **Questionário Psicológico**
-
-- 20+ etapas de perguntas
-- Diferentes tipos de input (texto, seleção, data)
-- Validação em tempo real
-- Progresso salvo automaticamente
-
-### 🌍 **Internacionalização**
-
-- Português, Inglês, Espanhol
-- Mudança de idioma preserva respostas
-- Traduções completas da interface
-
-### 📊 **Análise**
-
-- Processamento de respostas
-- Padrões comportamentais
-- Relatórios personalizados
-
-## 🏗️ Estrutura do Projeto
-
-```
+🧠 Como o produto funciona (visão de negócio)
+Usuário entra no app e passa por um onboarding com quiz (múltiplas etapas, diferentes tipos de input e validações)
+O sistema gera uma jornada personalizada e libera acesso ao fluxo principal
+No módulo autenticado, o usuário executa tarefas diárias com timer
+Durante tarefas de foco, o app pode bloquear apps selecionados (com integração ao sistema)
+Ao completar tarefas, o usuário acumula saldo/recompensas
+Esse saldo é usado em uma loja interna (marketplace)
+📱 Funcionalidades principais
+🔐 Autenticação e acesso
+Fluxo de autenticação com Firebase
+Entrada com Apple/Google em fluxo de boas-vindas
+Controle de acesso por estado do usuário (quiz concluído / premium)
+📝 Quiz e onboarding inteligente
+Jornada com várias etapas (inputs de texto, seleção única/múltipla, áudio, info screens, transições)
+Persistência de progresso
+Sincronização com backend
+Gate de paywall no fluxo
+⏱️ Sessões de foco e tarefas diárias
+Timer por tarefa
+Continuidade de sessão ativa
+Notificações de acompanhamento e conclusão
+Integração com Live Activities (quando disponível)
+🚫 Bloqueio de aplicativos (foco real)
+Tela para gestão de apps
+Integração com serviços de Screen Time/Device Activity
+Bloqueio e desbloqueio automático durante sessões de foco
+🌅 Rotina diária e disciplina
+Lógica de horário de despertar/alarme diário
+Regras de progresso por dia do protocolo
+Controle de tarefas concluídas e em andamento
+🛍️ Recompensas e marketplace
+Sistema de saldo no perfil do usuário
+Lista de itens disponíveis e histórico de compras
+Fluxo de compra com validação de saldo
+🌍 Internacionalização
+Suporte a PT/EN/ES via i18next
+Interface e fluxos traduzidos por namespace
+🛠️ Stack técnica
+React Native + Expo 52
+TypeScript
+React Navigation
+Styled Components
+Zustand (estado local)
+React Hook Form + Zod (formulários e validação)
+Firebase (auth + dados)
+MMKV + Keychain (persistência local/segura)
+Expo Notifications
+i18next
+Superwall / Revenue-style paywall flow (assinatura/monetização)
+Serviços nativos de Screen Time / bloqueio de apps
+🏗️ Estrutura do projeto
 src/
-├── app/                    # Configurações globais
-├── features/               # Funcionalidades principais
-│   ├── nonAuth/           # Funcionalidades públicas
-│   │   ├── welcome/       # Tela de boas-vindas
-│   │   ├── auth/          # Login/cadastro
-│   │   ├── quiz/          # Questionário principal
-│   │   └── analysis/      # Análise de resultados
-│   └── auth/              # Funcionalidades autenticadas
-│       ├── dashboard/     # Dashboard do usuário
-│       └── profile/       # Perfil do usuário
-├── shared/                # Código compartilhado
-│   ├── ui/               # Componentes UI
-│   ├── storage/          # MMKV e Keychain
-│   └── i18n/             # Internacionalização
-└── stores/               # Estados Zustand
-```
-
-## 🔧 Scripts Disponíveis
-
-```bash
+├── app/                    # Configuração global, navegação, i18n, providers
+├── features/
+│   ├── nonAuth/            # Welcome, auth inicial, quiz, paywall
+│   └── auth/               # Home, timer, perfil, rewards, marketplace, manage apps
+├── services/               # Firebase, timer, notificações, screen time, cache
+├── shared/                 # Componentes reutilizáveis, hooks, i18n, storage
+└── stores/                 # Estados globais (ex: auth)
+🔧 Scripts disponíveis
 # Desenvolvimento
 npm run dev                 # Expo start
-npm run dev-clean          # Limpar cache + start
-
+npm run dev:clean           # Expo start --clear
 # Plataformas
-npm run android            # Rodar no Android
-npm run ios                # Rodar no iOS
-
+npm run android             # Build/run Android device
+npm run ios                 # Script iOS (custom run)
 # Qualidade
-npm run fix:code           # Prettier + ESLint
-npm run type-check         # Verificar TypeScript
-```
+npm run fix:code            # Correções de lint/format
+npm run type-check          # Verificação TypeScript sem emit
+Diferenciais do app
+Arquitetura orientada a features
+Fluxo de produto completo: diagnóstico → ação → recompensa
+Forte integração com recursos nativos para foco real
+Base preparada para escala (modularização + serviços separados)
+Internacionalização nativa e experiência premium orientada a retenção
+📌 Status atual
+Projeto já possui:
 
-## 📋 Arquitetura
-
-### **Organização por Features**
-
-Cada feature é independente com sua própria estrutura:
-
-- `screens/` - Telas da feature
-- `components/` - Componentes específicos
-- `hooks/` - Lógica de negócio
-- `types/` - Interfaces TypeScript
-- `styles/` - Styled Components
-
-### **Separação de Responsabilidades**
-
-- **TSX**: Apenas renderização
-- **Hooks**: Lógica de negócio e estado
-- **Styled Components**: Estilos externos
-- **Types**: Interfaces em arquivos separados
-
-### **Regras de Desenvolvimento**
-
-Ver arquivo `RULES.md` para regras detalhadas de:
-
-- Nomenclatura de arquivos
-- Estrutura de código
-- Padrões de tipagem
-- Organização de componentes
-
-## 🌟 Características Técnicas
-
-- **Tipagem 100% TypeScript** - Zero uso de `any`
-- **Performance otimizada** - Hooks granulares e memoization
-- **Código limpo** - ESLint + Prettier automatizados
-- **Arquitetura escalável** - Features independentes
-- **Internacionalização robusta** - Sistema de chaves para traduções
-- **Storage eficiente** - MMKV para dados rápidos + Keychain para segurança
-
----
-
-**Desenvolvido com foco em experiência do usuário e qualidade de código**
+Fluxo não autenticado e autenticado separados
+Jornada de quiz e transição para app principal
+Timer de tarefas com persistência de estado
+Gestão de apps bloqueados
+Marketplace de recompensas
+Base de notificações e rotina diária
